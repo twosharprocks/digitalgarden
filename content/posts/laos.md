@@ -1,7 +1,7 @@
 ---
 title: "Laos"
 created: 2026-06-19
-updated: 2026-09-11
+updated: 2026-12-01
 status: seed
 tags:
   - caving
@@ -6430,6 +6430,7 @@ Khammouane and Bolikhamxay Karst
 - **Status:** Limited cave diving despite the presence of massive submerged river systems.
 - **Potential:** Extension of dry expeditions; explore downstream sumps and hidden blue holes.
 - **Best Season:** January to April.
+- 
 
 # Cave Notes
 
