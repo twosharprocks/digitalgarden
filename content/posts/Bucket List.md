@@ -107,7 +107,7 @@ related:
 		7. [Komodo Dragon?](https://www.muchbetteradventures.com/products/9963-adventures-hike-kayak-and-explore-indonesias-remote-islands/)
 	4. US - Cosmic Nomad: Johnson Space Centre, VLA, & Roswell
 - Dive
-	- Trip - Bikini Atoll - 2028 June
+	- Trip - Bikini Atoll - 2029 June
 	- [Christmas Island]({{< relref "posts/Christmas Island.md" >}}) - Christmas Island Karst Exploration Project
 	- [Muna Island]({{< relref "posts/Muna Island.md" >}})
 	- Plura Cave (& WW2 wrecks in Norway?

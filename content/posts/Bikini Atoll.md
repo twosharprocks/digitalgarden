@@ -1,7 +1,7 @@
 ---
 title: Bikini Atoll
 created: 2025-11-06
-updated: 2025-11-06
+updated: 2026-12-01
 status: seed
 region:
 sub-region:
@@ -16,7 +16,7 @@ related:
 # Caves
 - 
 # Trips
-- 
+- Trip - Bikini Atoll - 2029 June
 ---
 # References
 
