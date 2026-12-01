@@ -67,7 +67,7 @@ Remaining: 21
 49 - See Both Solar and Lunar Eclipses - [Website - 101 Things - Astronomy (49 & 77)]({{< relref "posts/Website - 101 Things - Astronomy (49 & 77).md" >}})
 50 - Write Your Name Over a Star on the Walk of Fame - Tim Allen
 51 - Learn Another Language - [Website - 101 Things - Languages (51 & 69)]({{< relref "posts/Website - 101 Things - Languages (51 & 69).md" >}})
-==52 - Read the Greatest Books Ever Written - INCOMPLETE==
+52 - Read the Greatest Books Ever Written - Finished 2026-12-02 with Bonfire of the Vanities
 53 - Complete a Coast to Coast Road Trip Across America - [Website - 101 Things - US Travel (43, 53 & 64)]({{< relref "posts/Website - 101 Things - US Travel (43, 53 & 64).md" >}})
 54 - Make at Least One Huge Purchase You Can't Afford - Ed Fringe 2010 trip
 55 - Score the Winning Goal/Try/Basket
