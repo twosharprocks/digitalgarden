@@ -40,7 +40,9 @@
     "title": "2025",
     "path": "/posts/2025/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/2025/",
-    "tags": []
+    "tags": [
+      "interests"
+    ]
   },
   "posts/30 meter cave.md": {
     "approved": true,
@@ -60,7 +62,9 @@
     "title": "360 Video to 3D Model",
     "path": "/posts/360-video-to-3d-model/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/360-video-to-3d-model/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/50 goals (old version).md": {
     "approved": true,
@@ -245,7 +249,9 @@
     "title": "About",
     "path": "/posts/about/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/about/",
-    "tags": []
+    "tags": [
+      "index"
+    ]
   },
   "posts/acoustic pot.md": {
     "approved": true,
@@ -287,7 +293,9 @@
     "title": "ADHD",
     "path": "/posts/adhd/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/adhd/",
-    "tags": []
+    "tags": [
+      "reference"
+    ]
   },
   "posts/admiral's cave.md": {
     "approved": true,
@@ -307,7 +315,9 @@
     "title": "Adventure",
     "path": "/posts/adventure/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/adventure/",
-    "tags": []
+    "tags": [
+      "trips"
+    ]
   },
   "posts/aerolito de paraiso.md": {
     "approved": true,
@@ -338,7 +348,9 @@
     "title": "Africa",
     "path": "/posts/africa/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/africa/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/agia sophia cave.md": {
     "approved": true,
@@ -1095,7 +1107,9 @@
     "title": "Arkansas",
     "path": "/posts/arkansas/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/arkansas/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/armenia.md": {
     "approved": true,
@@ -1531,7 +1545,9 @@
     "title": "Balkans",
     "path": "/posts/balkans/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/balkans/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/barbers cave.md": {
     "approved": true,
@@ -1650,7 +1666,9 @@
     "title": "Baubau Island",
     "path": "/posts/baubau-island/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/baubau-island/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/baucau district.md": {
     "approved": true,
@@ -1791,7 +1809,9 @@
     "title": "Belize",
     "path": "/posts/belize/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/belize/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/bellamar caves.md": {
     "approved": true,
@@ -1899,7 +1919,9 @@
     "title": "Bhutan",
     "path": "/posts/bhutan/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/bhutan/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/bial.md": {
     "approved": true,
@@ -1952,7 +1974,9 @@
     "title": "Bikini Atoll",
     "path": "/posts/bikini-atoll/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/bikini-atoll/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/bildoolja cave-.md": {
     "approved": true,
@@ -3204,7 +3228,9 @@
     "title": "Camooweal",
     "path": "/posts/camooweal/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/camooweal/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/camping.md": {
     "approved": true,
@@ -3257,7 +3283,9 @@
     "title": "Cape Range",
     "path": "/posts/cape-range/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cape-range/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/captain cave.md": {
     "approved": true,
@@ -3618,7 +3646,9 @@
     "title": "Cave Diving TV Show",
     "path": "/posts/cave-diving-tv-show/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cave-diving-tv-show/",
-    "tags": []
+    "tags": [
+      "ideas"
+    ]
   },
   "posts/cave entries to write.md": {
     "approved": true,
@@ -3915,7 +3945,9 @@
     "title": "Cayman Islands",
     "path": "/posts/cayman-islands/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cayman-islands/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/cedar harbour caves - location tbc.md": {
     "approved": true,
@@ -4386,7 +4418,9 @@
     "title": "Cheat Sheet - Cryptography",
     "path": "/posts/cheat-sheet---cryptography/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cheat-sheet---cryptography/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cheat sheet - linux.md": {
     "approved": true,
@@ -4395,7 +4429,9 @@
     "title": "Cheat Sheet - Linux",
     "path": "/posts/cheat-sheet---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cheat-sheet---linux/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cheat sheet - networking.md": {
     "approved": true,
@@ -4404,7 +4440,9 @@
     "title": "Cheat Sheet - Networking",
     "path": "/posts/cheat-sheet---networking/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cheat-sheet---networking/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cheat sheet - windows.md": {
     "approved": true,
@@ -4413,7 +4451,9 @@
     "title": "Cheat Sheet - Windows",
     "path": "/posts/cheat-sheet---windows/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cheat-sheet---windows/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cherokee sink.md": {
     "approved": true,
@@ -4565,7 +4605,9 @@
     "title": "ChOptima CCR",
     "path": "/posts/choptima-ccr/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/choptima-ccr/",
-    "tags": []
+    "tags": [
+      "rebreather"
+    ]
   },
   "posts/choptima pre-dive.md": {
     "approved": true,
@@ -4662,7 +4704,9 @@
     "title": "CISA - 1A - IS Audit Process Planning",
     "path": "/posts/cisa---1a---is-audit-process-planning/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cisa---1a---is-audit-process-planning/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cisa - 1b - is audit process execution.md": {
     "approved": true,
@@ -4671,7 +4715,9 @@
     "title": "CISA - 1B - IS Audit Process Execution",
     "path": "/posts/cisa---1b---is-audit-process-execution/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cisa---1b---is-audit-process-execution/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cisa - 2a - governance.md": {
     "approved": true,
@@ -4680,7 +4726,9 @@
     "title": "CISA - 2A - Governance",
     "path": "/posts/cisa---2a---governance/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cisa---2a---governance/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cisa - 2b - it management.md": {
     "approved": true,
@@ -4689,7 +4737,9 @@
     "title": "CISA - 2B - IT Management",
     "path": "/posts/cisa---2b---it-management/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cisa---2b---it-management/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cisa - 3a - is acquisition and development.md": {
     "approved": true,
@@ -4698,7 +4748,9 @@
     "title": "CISA - 3A - IS Acquisition and Development",
     "path": "/posts/cisa---3a---is-acquisition-and-development/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cisa---3a---is-acquisition-and-development/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cisa - 3b - is implementation.md": {
     "approved": true,
@@ -4707,7 +4759,9 @@
     "title": "CISA - 3B - IS Implementation",
     "path": "/posts/cisa---3b---is-implementation/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cisa---3b---is-implementation/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cisa - 4a - is operations.md": {
     "approved": true,
@@ -4716,7 +4770,9 @@
     "title": "CISA - 4A - IS Operations",
     "path": "/posts/cisa---4a---is-operations/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cisa---4a---is-operations/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cisa - 4b - business resilience.md": {
     "approved": true,
@@ -4725,7 +4781,9 @@
     "title": "CISA - 4B - Business Resilience",
     "path": "/posts/cisa---4b---business-resilience/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cisa---4b---business-resilience/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cisa - 5a - info asset security and control.md": {
     "approved": true,
@@ -4734,7 +4792,9 @@
     "title": "CISA - 5A - Info Asset Security and Control",
     "path": "/posts/cisa---5a---info-asset-security-and-control/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cisa---5a---info-asset-security-and-control/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cisa - 5b - security event management.md": {
     "approved": true,
@@ -4743,7 +4803,9 @@
     "title": "CISA - 5B - Security Event Management",
     "path": "/posts/cisa---5b---security-event-management/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cisa---5b---security-event-management/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cisa.md": {
     "approved": true,
@@ -4752,7 +4814,9 @@
     "title": "CISA",
     "path": "/posts/cisa/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cisa/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cissp - 1 - security & risk management.md": {
     "approved": true,
@@ -4761,7 +4825,9 @@
     "title": "CISSP - 1 - Security & Risk Management",
     "path": "/posts/cissp---1---security--risk-management/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cissp---1---security--risk-management/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cissp - 2 - asset security.md": {
     "approved": true,
@@ -4770,7 +4836,9 @@
     "title": "CISSP - 2 - Asset Security",
     "path": "/posts/cissp---2---asset-security/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cissp---2---asset-security/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cissp - 3 - security architecture & engineering.md": {
     "approved": true,
@@ -4779,7 +4847,9 @@
     "title": "CISSP - 3 - Security Architecture & Engineering",
     "path": "/posts/cissp---3---security-architecture--engineering/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cissp---3---security-architecture--engineering/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cissp - 4 - communication & network security.md": {
     "approved": true,
@@ -4788,7 +4858,9 @@
     "title": "CISSP - 4 - Communication & Network Security",
     "path": "/posts/cissp---4---communication--network-security/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cissp---4---communication--network-security/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cissp - 5 - identity & access management (iam).md": {
     "approved": true,
@@ -4797,7 +4869,9 @@
     "title": "CISSP - 5 - Identity & Access Management (IAM)",
     "path": "/posts/cissp---5---identity--access-management-iam/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cissp---5---identity--access-management-iam/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cissp - 6 - security assessment & testing.md": {
     "approved": true,
@@ -4806,7 +4880,9 @@
     "title": "CISSP - 6 - Security Assessment & Testing",
     "path": "/posts/cissp---6---security-assessment--testing/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cissp---6---security-assessment--testing/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cissp - 7 - security operations.md": {
     "approved": true,
@@ -4815,7 +4891,9 @@
     "title": "CISSP - 7 - Security Operations",
     "path": "/posts/cissp---7---security-operations/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cissp---7---security-operations/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cissp - 8 - software development security.md": {
     "approved": true,
@@ -4824,7 +4902,9 @@
     "title": "CISSP - 8 - Software Development Security",
     "path": "/posts/cissp---8---software-development-security/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cissp---8---software-development-security/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cissp - misc notes.md": {
     "approved": true,
@@ -4833,7 +4913,9 @@
     "title": "CISSP - Misc Notes",
     "path": "/posts/cissp---misc-notes/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cissp---misc-notes/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cissp - note - i took the world’s hardest cybersecurity exam.md": {
     "approved": true,
@@ -4842,7 +4924,9 @@
     "title": "CISSP - Note - I Took The World’s HARDEST Cybersecurity Exam",
     "path": "/posts/cissp---note---i-took-the-worlds-hardest-cybersecurity-exam/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cissp---note---i-took-the-worlds-hardest-cybersecurity-exam/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cissp.md": {
     "approved": true,
@@ -4851,7 +4935,9 @@
     "title": "CISSP",
     "path": "/posts/cissp/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cissp/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/citrus blue spring.md": {
     "approved": true,
@@ -5829,7 +5915,9 @@
     "title": "Cosmology",
     "path": "/posts/cosmology/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cosmology/",
-    "tags": []
+    "tags": [
+      "interests"
+    ]
   },
   "posts/costa rica.md": {
     "approved": true,
@@ -5838,7 +5926,9 @@
     "title": "Costa Rica",
     "path": "/posts/costa-rica/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/costa-rica/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/cotter caves.md": {
     "approved": true,
@@ -6518,7 +6608,9 @@
     "title": "Crete",
     "path": "/posts/crete/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/crete/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/crevice cave.md": {
     "approved": true,
@@ -6538,7 +6630,9 @@
     "title": "CRISC",
     "path": "/posts/crisc/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/crisc/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cristalita de papaya cave.md": {
     "approved": true,
@@ -6932,7 +7026,9 @@
     "title": "Cyber - Training & Certifications",
     "path": "/posts/cyber---training--certifications/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cyber---training--certifications/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cyber glossary.md": {
     "approved": true,
@@ -6941,7 +7037,9 @@
     "title": "Cyber Glossary",
     "path": "/posts/cyber-glossary/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cyber-glossary/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cyber security - job domains & interview prep.md": {
     "approved": true,
@@ -6950,7 +7048,9 @@
     "title": "Cyber Security - Job Domains & Interview Prep",
     "path": "/posts/cyber-security---job-domains--interview-prep/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cyber-security---job-domains--interview-prep/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cyber security - resources.md": {
     "approved": true,
@@ -6959,7 +7059,9 @@
     "title": "Cyber Security - Resources",
     "path": "/posts/cyber-security---resources/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cyber-security---resources/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/cyber security.md": {
     "approved": true,
@@ -7001,7 +7103,9 @@
     "title": "Cyprus",
     "path": "/posts/cyprus/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/cyprus/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/czechia.md": {
     "approved": true,
@@ -7538,7 +7642,9 @@
     "title": "Digital Garden - Dashboard",
     "path": "/posts/digital-garden---dashboard/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/digital-garden---dashboard/",
-    "tags": []
+    "tags": [
+      "knowledge-management"
+    ]
   },
   "posts/digital garden.md": {
     "approved": true,
@@ -7626,17 +7732,8 @@
     "title": "Diving - Gear",
     "path": "/posts/diving---gear/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/diving---gear/",
-    "tags": []
-  },
-  "posts/diving - ideas.md": {
-    "approved": true,
-    "source_title": "Diving - Ideas",
-    "hugo_title": "Diving - Ideas",
-    "title": "Diving - Ideas",
-    "path": "/posts/diving---ideas/",
-    "url": "https://digitalgarden.joshrichards.com.au/posts/diving---ideas/",
     "tags": [
-      "ideas"
+      "interests"
     ]
   },
   "posts/diving - reading.md": {
@@ -7646,7 +7743,9 @@
     "title": "Diving - Reading",
     "path": "/posts/diving---reading/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/diving---reading/",
-    "tags": []
+    "tags": [
+      "interests"
+    ]
   },
   "posts/diving.md": {
     "approved": true,
@@ -13302,7 +13401,9 @@
     "title": "Kalimantan",
     "path": "/posts/kalimantan/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/kalimantan/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/kamu cave.md": {
     "approved": true,
@@ -14015,7 +14116,9 @@
     "title": "Kayaking - Glenelg River Canoe Trail",
     "path": "/posts/kayaking---glenelg-river-canoe-trail/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/kayaking---glenelg-river-canoe-trail/",
-    "tags": []
+    "tags": [
+      "trips"
+    ]
   },
   "posts/kayaking.md": {
     "approved": true,
@@ -14521,7 +14624,9 @@
     "title": "Kyrgyzstan",
     "path": "/posts/kyrgyzstan/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/kyrgyzstan/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/kızören sinkhole.md": {
     "approved": true,
@@ -18193,7 +18298,9 @@
     "title": "Lot - France",
     "path": "/posts/lot---france/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/lot---france/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/lucayan caverns (ben's cave).md": {
     "approved": true,
@@ -18411,7 +18518,9 @@
     "title": "Malaga - Spain",
     "path": "/posts/malaga---spain/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/malaga---spain/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/malamanga cave.md": {
     "approved": true,
@@ -18453,7 +18562,9 @@
     "title": "Malta - Gozo",
     "path": "/posts/malta---gozo/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/malta---gozo/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/malý výtok.md": {
     "approved": true,
@@ -19806,7 +19917,9 @@
     "title": "Middle East",
     "path": "/posts/middle-east/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/middle-east/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/midwerta spring.md": {
     "approved": true,
@@ -19903,7 +20016,9 @@
     "title": "Minamidaito (South Daito)",
     "path": "/posts/minamidaito-south-daito/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/minamidaito-south-daito/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/mini essay - 'surely you're joking mr feynman' (richard feynman).md": {
     "approved": true,
@@ -20721,7 +20836,9 @@
     "title": "Moluccas",
     "path": "/posts/moluccas/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/moluccas/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/monbulla cave - location tbc.md": {
     "approved": true,
@@ -21697,7 +21814,9 @@
     "title": "New Caledonia",
     "path": "/posts/new-caledonia/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/new-caledonia/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/new nullabor cave.md": {
     "approved": true,
@@ -22006,7 +22125,9 @@
     "title": "Notes - ASD Annual Cyber Threat Report 2023-2024",
     "path": "/posts/notes---asd-annual-cyber-threat-report-2023-2024/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/notes---asd-annual-cyber-threat-report-2023-2024/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/notes - brief history & ethos of the digital garden.md": {
     "approved": true,
@@ -22026,7 +22147,9 @@
     "title": "Notes - Burning Down Cities",
     "path": "/posts/notes---burning-down-cities/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/notes---burning-down-cities/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/notes - notebooklm with obsidian.md": {
     "approved": true,
@@ -22543,7 +22666,9 @@
     "title": "Old Website Posts",
     "path": "/posts/old-website-posts/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/old-website-posts/",
-    "tags": []
+    "tags": [
+      "writing"
+    ]
   },
   "posts/old wombat hole.md": {
     "approved": true,
@@ -22706,7 +22831,9 @@
     "title": "OSCP - Access - AD",
     "path": "/posts/oscp---access---ad/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---access---ad/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - active directory.md": {
     "approved": true,
@@ -22715,7 +22842,9 @@
     "title": "OSCP - Active Directory",
     "path": "/posts/oscp---active-directory/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---active-directory/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - algernon - windows.md": {
     "approved": true,
@@ -22724,7 +22853,9 @@
     "title": "OSCP - Algernon - Windows",
     "path": "/posts/oscp---algernon---windows/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---algernon---windows/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - astronaut - linux.md": {
     "approved": true,
@@ -22733,7 +22864,9 @@
     "title": "OSCP - Astronaut - Linux",
     "path": "/posts/oscp---astronaut---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---astronaut---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - authby - windows.md": {
     "approved": true,
@@ -22742,7 +22875,9 @@
     "title": "OSCP - Authby - Windows",
     "path": "/posts/oscp---authby---windows/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---authby---windows/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - blackgate - linux.md": {
     "approved": true,
@@ -22751,7 +22886,9 @@
     "title": "OSCP - Blackgate - Linux",
     "path": "/posts/oscp---blackgate---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---blackgate---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - boolean - linux.md": {
     "approved": true,
@@ -22760,7 +22897,9 @@
     "title": "OSCP - Boolean - Linux",
     "path": "/posts/oscp---boolean---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---boolean---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - cheat sheet - active directory.md": {
     "approved": true,
@@ -22802,7 +22941,9 @@
     "title": "OSCP - Clue - Linux",
     "path": "/posts/oscp---clue---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---clue---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - cockpit - linux.md": {
     "approved": true,
@@ -22811,7 +22952,9 @@
     "title": "OSCP - Cockpit - Linux",
     "path": "/posts/oscp---cockpit---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---cockpit---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - codo - linux.md": {
     "approved": true,
@@ -22820,7 +22963,9 @@
     "title": "OSCP - Codo - Linux",
     "path": "/posts/oscp---codo---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---codo---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - crane - linux.md": {
     "approved": true,
@@ -22829,7 +22974,9 @@
     "title": "OSCP - Crane - Linux",
     "path": "/posts/oscp---crane---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---crane---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - exam prep.md": {
     "approved": true,
@@ -22849,7 +22996,9 @@
     "title": "OSCP - Exfiltrated - Linux",
     "path": "/posts/oscp---exfiltrated---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---exfiltrated---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - extplorer - linux.md": {
     "approved": true,
@@ -22858,7 +23007,9 @@
     "title": "OSCP - Extplorer - Linux",
     "path": "/posts/oscp---extplorer---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---extplorer---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - fired - linux.md": {
     "approved": true,
@@ -22867,7 +23018,9 @@
     "title": "OSCP - Fired - Linux",
     "path": "/posts/oscp---fired---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---fired---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - flu - linux.md": {
     "approved": true,
@@ -22876,7 +23029,9 @@
     "title": "OSCP - Flu - Linux",
     "path": "/posts/oscp---flu---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---flu---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - htb - active directory.md": {
     "approved": true,
@@ -22885,7 +23040,9 @@
     "title": "OSCP - HTB - Active Directory",
     "path": "/posts/oscp---htb---active-directory/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---htb---active-directory/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - htb - linux.md": {
     "approved": true,
@@ -22894,7 +23051,9 @@
     "title": "OSCP - HTB - Linux",
     "path": "/posts/oscp---htb---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---htb---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - htb - windows.md": {
     "approved": true,
@@ -22903,7 +23062,9 @@
     "title": "OSCP - HTB - Windows",
     "path": "/posts/oscp---htb---windows/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---htb---windows/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - hub - linux.md": {
     "approved": true,
@@ -22912,7 +23073,9 @@
     "title": "OSCP - Hub - Linux",
     "path": "/posts/oscp---hub---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---hub---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - hutch - windows.md": {
     "approved": true,
@@ -22921,7 +23084,9 @@
     "title": "OSCP - Hutch - Windows",
     "path": "/posts/oscp---hutch---windows/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---hutch---windows/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - image - linux.md": {
     "approved": true,
@@ -22930,7 +23095,9 @@
     "title": "OSCP - Image - Linux",
     "path": "/posts/oscp---image---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---image---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - internal - windows.md": {
     "approved": true,
@@ -22939,7 +23106,9 @@
     "title": "OSCP - Internal - Windows",
     "path": "/posts/oscp---internal---windows/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---internal---windows/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - jacko - windows.md": {
     "approved": true,
@@ -22948,7 +23117,9 @@
     "title": "OSCP - Jacko - Windows",
     "path": "/posts/oscp---jacko---windows/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---jacko---windows/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - kevin - windows (dnf).md": {
     "approved": true,
@@ -22957,7 +23128,9 @@
     "title": "OSCP - Kevin - Windows (DNF)",
     "path": "/posts/oscp---kevin---windows-dnf/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---kevin---windows-dnf/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - lavita - linux.md": {
     "approved": true,
@@ -22966,7 +23139,9 @@
     "title": "OSCP - LaVita - Linux",
     "path": "/posts/oscp---lavita---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---lavita---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - law - linux.md": {
     "approved": true,
@@ -22975,7 +23150,9 @@
     "title": "OSCP - Law - Linux",
     "path": "/posts/oscp---law---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---law---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - levram - linux.md": {
     "approved": true,
@@ -22984,7 +23161,9 @@
     "title": "OSCP - Levram - Linux",
     "path": "/posts/oscp---levram---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---levram---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - ochima - linux.md": {
     "approved": true,
@@ -22993,7 +23172,9 @@
     "title": "OSCP - Ochima - Linux",
     "path": "/posts/oscp---ochima---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---ochima---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - pc - linux.md": {
     "approved": true,
@@ -23002,7 +23183,9 @@
     "title": "OSCP - PC - Linux",
     "path": "/posts/oscp---pc---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---pc---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - pelican - linux.md": {
     "approved": true,
@@ -23011,7 +23194,9 @@
     "title": "OSCP - Pelican - Linux",
     "path": "/posts/oscp---pelican---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---pelican---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - plum - linux.md": {
     "approved": true,
@@ -23020,7 +23205,9 @@
     "title": "OSCP - Plum - Linux",
     "path": "/posts/oscp---plum---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---plum---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - provinggrounds - linux.md": {
     "approved": true,
@@ -23029,7 +23216,9 @@
     "title": "OSCP - ProvingGrounds - Linux",
     "path": "/posts/oscp---provinggrounds---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---provinggrounds---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - pyloader - linux.md": {
     "approved": true,
@@ -23038,7 +23227,9 @@
     "title": "OSCP - PyLoader - Linux",
     "path": "/posts/oscp---pyloader---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---pyloader---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - rubydome - linux.md": {
     "approved": true,
@@ -23047,7 +23238,9 @@
     "title": "OSCP - RubyDome - Linux",
     "path": "/posts/oscp---rubydome---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---rubydome---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - scrutiny - linux.md": {
     "approved": true,
@@ -23056,7 +23249,9 @@
     "title": "OSCP - Scrutiny - Linux",
     "path": "/posts/oscp---scrutiny---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---scrutiny---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - squid - windows.md": {
     "approved": true,
@@ -23065,7 +23260,9 @@
     "title": "OSCP - Squid - Windows",
     "path": "/posts/oscp---squid---windows/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---squid---windows/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - twiggy - linux.md": {
     "approved": true,
@@ -23074,7 +23271,9 @@
     "title": "OSCP - Twiggy - Linux",
     "path": "/posts/oscp---twiggy---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---twiggy---linux/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp - windows.md": {
     "approved": true,
@@ -23083,7 +23282,9 @@
     "title": "OSCP - Windows",
     "path": "/posts/oscp---windows/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---windows/",
-    "tags": []
+    "tags": [
+      "oscp"
+    ]
   },
   "posts/oscp.md": {
     "approved": true,
@@ -23202,7 +23403,9 @@
     "title": "Pacific North-West",
     "path": "/posts/pacific-north-west/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/pacific-north-west/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/paddock karst.md": {
     "approved": true,
@@ -23591,7 +23794,9 @@
     "title": "Pentesting",
     "path": "/posts/pentesting/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/pentesting/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/permadian mata air lambiku.md": {
     "approved": true,
@@ -23809,7 +24014,9 @@
     "title": "Photogrammetry - Processing",
     "path": "/posts/photogrammetry---processing/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/photogrammetry---processing/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/photogrammetry.md": {
     "approved": true,
@@ -23829,7 +24036,9 @@
     "title": "Physical Access",
     "path": "/posts/physical-access/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/physical-access/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/physics.md": {
     "approved": true,
@@ -23959,7 +24168,9 @@
     "title": "Places to Live",
     "path": "/posts/places-to-live/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/places-to-live/",
-    "tags": []
+    "tags": [
+      "interests"
+    ]
   },
   "posts/planina cave.md": {
     "approved": true,
@@ -24782,7 +24993,9 @@
     "title": "Rebreathers",
     "path": "/posts/rebreathers/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/rebreathers/",
-    "tags": []
+    "tags": [
+      "rebreather"
+    ]
   },
   "posts/red hands cave.md": {
     "approved": true,
@@ -25442,7 +25655,9 @@
     "title": "Réunion Island",
     "path": "/posts/r%C3%A9union-island/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/r%C3%A9union-island/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/sagrado.md": {
     "approved": true,
@@ -26095,7 +26310,9 @@
     "title": "Seychelles",
     "path": "/posts/seychelles/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/seychelles/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/sf19002.md": {
     "approved": true,
@@ -27117,7 +27334,9 @@
     "title": "Solomon Islands",
     "path": "/posts/solomon-islands/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/solomon-islands/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/som hein cave.md": {
     "approved": true,
@@ -27500,7 +27719,9 @@
     "title": "Speaking",
     "path": "/posts/speaking/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/speaking/",
-    "tags": []
+    "tags": [
+      "writing"
+    ]
   },
   "posts/spencer pond.md": {
     "approved": true,
@@ -29170,7 +29391,9 @@
     "title": "Threat Modelling",
     "path": "/posts/threat-modelling/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/threat-modelling/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/three counties system.md": {
     "approved": true,
@@ -32485,7 +32708,9 @@
     "title": "Web App Vulnerability",
     "path": "/posts/web-app-vulnerability/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/web-app-vulnerability/",
-    "tags": []
+    "tags": [
+      "cyber-security"
+    ]
   },
   "posts/webbs cave.md": {
     "approved": true,
@@ -34266,7 +34491,9 @@
     "title": "West Papua",
     "path": "/posts/west-papua/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/west-papua/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/west timor.md": {
     "approved": true,
@@ -34275,7 +34502,9 @@
     "title": "West Timor",
     "path": "/posts/west-timor/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/west-timor/",
-    "tags": []
+    "tags": [
+      "caving"
+    ]
   },
   "posts/western australia.md": {
     "approved": true,
@@ -34647,7 +34876,9 @@
     "title": "Wingsuit",
     "path": "/posts/wingsuit/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/wingsuit/",
-    "tags": []
+    "tags": [
+      "interests"
+    ]
   },
   "posts/winnap sinkholes - dcb00f2f.md": {
     "approved": true,

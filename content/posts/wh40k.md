@@ -1,11 +1,13 @@
 ---
 title: WH40k
 created: 2025-10-31
-updated: 2025-10-31
+updated: 2026-12-01
 status: seed
 tags:
   - interests
 related:
+  - "[[WH40K - Armies - Dark Angels]]"
+  - "[[WH40K - Armies - Imperial Knights]]"
 ---
 What is the appeal here? You love painting them and how cool they look, and you love the lore, but you have never had any kind of interest in playing the boardgame?
 

@@ -3,6 +3,8 @@ title: "CISA - 5B - Security Event Management"
 created: 2026-05-02
 updated: 2026-06-30
 status: seed
+tags:
+  - cyber-security
 related: 
   - "[[CISA]]"
   - "[[Cyber Security]]"

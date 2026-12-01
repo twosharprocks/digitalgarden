@@ -3,6 +3,8 @@ title: "CISA - 1A - IS Audit Process Planning"
 created: 2026-04-17
 updated: 2026-06-28
 status: seed
+tags:
+  - cyber-security
 related:
   - "[[CISA]]"
   - "[[Cyber Security]]"

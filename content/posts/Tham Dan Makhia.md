@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Laos]]"
+related:
+  - "[[Laos]]"
 catalog-type: "cave"
 verification: "researched"
 ---

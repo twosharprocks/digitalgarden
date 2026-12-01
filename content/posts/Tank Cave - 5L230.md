@@ -1,7 +1,8 @@
 ---
 title: "Tank Cave - 5L230"
 created: 2026-04-09
-updated: 2026-11-09
+updated: 2026-12-01
+status: seed
 tags:
   - caving
 region: "[[South Australia]]"

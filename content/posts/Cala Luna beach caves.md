@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Italy]]"
+related:
+  - "[[Italy]]"
 catalog-type: "sea-caves"
 verification: "researched"
 ---

@@ -3,6 +3,8 @@ title: CISSP
 created: 2025-07-15
 updated: 2026-07-08
 status: seed
+tags:
+  - cyber-security
 related: 
   - "[[Cyber Security]]"
   - "[[Cyber - Training & Certifications]]"

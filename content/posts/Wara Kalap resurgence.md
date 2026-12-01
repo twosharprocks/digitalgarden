@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Papua New Guinea]]"
+related:
+  - "[[Papua New Guinea]]"
 catalog-type: "karst-system"
 verification: "researched"
 ---

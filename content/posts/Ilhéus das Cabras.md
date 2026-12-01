@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Portugal]]"
+related:
+  - "[[Portugal]]"
 catalog-type: "dive-area"
 verification: "researched"
 ---

@@ -1,11 +1,13 @@
 ---
 title: Digital Garden
 created: 2025-04-12
-updated: 2026-10-29
+updated: 2026-12-01
 status: seed
 tags:
   - knowledge-management
 related:
+  - "[[Notes - Brief History & Ethos of the Digital Garden]]"
+  - "[[Mini Essay - Digital Garden]]"
 ---
 Reference: https://youtu.be/en56OKg5hyc?si=W3YCDI4uDlcOk5Nd
 My digital garden: https://digitalgarden.joshrichards.com.au/

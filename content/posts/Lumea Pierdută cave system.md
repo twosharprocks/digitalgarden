@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Romania]]"
+related:
+  - "[[Romania]]"
 catalog-type: "cave-system"
 verification: "researched"
 ---

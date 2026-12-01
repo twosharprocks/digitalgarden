@@ -3,6 +3,8 @@ title: "CISA - 1B - IS Audit Process Execution"
 created: 2026-04-20
 updated: 2026-06-30
 status: seed
+tags:
+  - cyber-security
 related:
   - "[[CISA]]"
   - "[[CISA - 1A - IS Audit Process Planning]]"

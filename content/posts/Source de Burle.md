@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[France]]"
+related:
+  - "[[France]]"
 catalog-type: "karst-spring"
 verification: "researched"
 ---

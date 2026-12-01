@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Oman]]"
+related:
+  - "[[Oman]]"
 catalog-type: "cave"
 verification: "researched"
 obsidian_aliases:

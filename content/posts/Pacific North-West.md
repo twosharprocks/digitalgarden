@@ -3,6 +3,8 @@ title: "Pacific North-West"
 created: 2026-06-19
 updated: 2026-06-19
 status: seed
+tags:
+  - caving
 region: "[[United States]]"
 catalog-type: "region"
 related:
@@ -717,7 +719,6 @@ related:
 - [Diros cave [el]]({{< relref "posts/Diros cave [el].md" >}})
 - [Diving]({{< relref "posts/diving.md" >}})
 - [Diving - Gear]({{< relref "posts/Diving - Gear.md" >}})
-- [Diving - Ideas]({{< relref "posts/Diving - Ideas.md" >}})
 - [Diving - Reading]({{< relref "posts/Diving - Reading.md" >}})
 - [Divje Jezero]({{< relref "posts/Divje Jezero.md" >}})
 - [Dobes Hole]({{< relref "posts/Dobes Hole.md" >}})
@@ -3922,7 +3923,6 @@ related:
 - [Diros cave [el]]({{< relref "posts/Diros cave [el].md" >}})
 - [Diving]({{< relref "posts/diving.md" >}})
 - [Diving - Gear]({{< relref "posts/Diving - Gear.md" >}})
-- [Diving - Ideas]({{< relref "posts/Diving - Ideas.md" >}})
 - [Diving - Reading]({{< relref "posts/Diving - Reading.md" >}})
 - [Divje Jezero]({{< relref "posts/Divje Jezero.md" >}})
 - [Dobes Hole]({{< relref "posts/Dobes Hole.md" >}})

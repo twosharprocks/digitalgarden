@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Belgium]]"
+related:
+  - "[[Belgium]]"
 catalog-type: "cave"
 verification: "researched"
 obsidian_aliases:

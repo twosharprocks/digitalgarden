@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Brazil]]"
+related:
+  - "[[Brazil]]"
 catalog-type: "cave"
 verification: "researched"
 ---

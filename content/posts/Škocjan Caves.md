@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Slovenia]]"
+related:
+  - "[[Slovenia]]"
 catalog-type: "cave-system"
 verification: "researched"
 ---

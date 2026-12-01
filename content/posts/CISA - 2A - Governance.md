@@ -3,6 +3,8 @@ title: "CISA - 2A - Governance"
 created: 2026-04-22
 updated: 2026-06-28
 status: seed
+tags:
+  - cyber-security
 related:
   - "[[CISA]]"
   - "[[Cyber Security]]"

@@ -1,9 +1,13 @@
 ---
 region: "[[Asia]]"
 title: "Central Asia"
+created: 2026-10-27
+updated: 2026-12-01
 status: seed
 tags:
   - caving
+related:
+  - "[[Asia]]"
 catalog-type: "region"
 ---
 # Sub-regions
@@ -713,7 +717,6 @@ catalog-type: "region"
 - [Diros cave [el]]({{< relref "posts/Diros cave [el].md" >}})
 - [Diving]({{< relref "posts/diving.md" >}})
 - [Diving - Gear]({{< relref "posts/Diving - Gear.md" >}})
-- [Diving - Ideas]({{< relref "posts/Diving - Ideas.md" >}})
 - [Diving - Reading]({{< relref "posts/Diving - Reading.md" >}})
 - [Divje Jezero]({{< relref "posts/Divje Jezero.md" >}})
 - [Dobes Hole]({{< relref "posts/Dobes Hole.md" >}})
@@ -3918,7 +3921,6 @@ catalog-type: "region"
 - [Diros cave [el]]({{< relref "posts/Diros cave [el].md" >}})
 - [Diving]({{< relref "posts/diving.md" >}})
 - [Diving - Gear]({{< relref "posts/Diving - Gear.md" >}})
-- [Diving - Ideas]({{< relref "posts/Diving - Ideas.md" >}})
 - [Diving - Reading]({{< relref "posts/Diving - Reading.md" >}})
 - [Divje Jezero]({{< relref "posts/Divje Jezero.md" >}})
 - [Dobes Hole]({{< relref "posts/Dobes Hole.md" >}})

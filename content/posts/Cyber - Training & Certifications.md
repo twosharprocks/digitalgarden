@@ -3,6 +3,8 @@ title: Cyber - Training & Certifications
 created: 2025-11-01
 updated: 2026-11-23
 status: tree
+tags:
+  - cyber-security
 related: 
   - "[[Cyber Security]]"
   - "[[Study]]"

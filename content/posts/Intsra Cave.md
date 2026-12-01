@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Georgia]]"
+related:
+  - "[[Georgia]]"
 catalog-type: "cave"
 verification: "researched"
 obsidian_aliases:

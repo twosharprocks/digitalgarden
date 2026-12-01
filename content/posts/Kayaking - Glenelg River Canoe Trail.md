@@ -3,6 +3,8 @@ title: Kayaking - Glenelg River Canoe Trail
 created: 2025-12-21
 updated: 2026-10-31
 status: seed
+tags:
+  - trips
 related:
   - "[[Kayaking]]"
 ---

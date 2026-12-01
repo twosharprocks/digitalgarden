@@ -3,6 +3,8 @@ title: Speaking
 created: 2025-11-01
 updated: 2026-10-13
 status: seed
+tags:
+  - writing
 related:
   - "[[Exploration]]"
   - "[[Diving]]"

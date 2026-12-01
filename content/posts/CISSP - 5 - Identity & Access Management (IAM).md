@@ -3,6 +3,8 @@ title: CISSP - 5 - Identity & Access Management (IAM)
 created: 2025-06-03
 updated: 2025-10-30
 status: reference
+tags:
+  - cyber-security
 related: 
   - "[[CISSP]]"
   - "[[Cyber Security]]"

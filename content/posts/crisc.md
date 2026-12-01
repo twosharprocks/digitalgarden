@@ -3,6 +3,8 @@ title: CRISC
 created: 2025-07-08
 updated: 2025-11-01
 status: seed
+tags:
+  - cyber-security
 related: 
   - "[[Cyber Security]]"
   - "[[IRAP Assessor]]"

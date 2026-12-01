@@ -3,6 +3,8 @@ title: OSCP - Windows
 created: 2026-01-26
 updated: 2025-07-05
 status: seed
+tags:
+  - oscp
 related: "[[Cyber Security]]"
 ---
 Tags: [OSCP]({{< relref "posts/oscp.md" >}})

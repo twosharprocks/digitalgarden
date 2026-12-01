@@ -3,6 +3,8 @@ title: CISSP - 6 - Security Assessment & Testing
 created: 2025-04-14
 updated: 2025-10-30
 status: reference
+tags:
+  - cyber-security
 related: 
   - "[[CISSP]]"
   - "[[Cyber Security]]"

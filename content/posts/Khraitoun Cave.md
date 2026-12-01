@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Middle East]]"
+related:
+  - "[[Middle East]]"
 catalog-type: cave
 verification: researched
 ---

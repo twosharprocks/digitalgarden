@@ -1,11 +1,13 @@
 ---
 title: Notes - NotebookLM with Obsidian
 created: 2025-04-06
-updated: 2026-09-28
+updated: 2026-12-01
 status: seed
 tags:
   - knowledge-management
 related:
+  - "[[Digital Garden]]"
+  - "[[Markdown Formatting]]"
 ---
 ---
 Notebook LM accepts Markdown

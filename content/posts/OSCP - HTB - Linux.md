@@ -3,6 +3,8 @@ title: OSCP - HTB - Linux
 created: 2026-01-26
 updated: 2025-10-02
 status: seed
+tags:
+  - oscp
 related: "[[Cyber Security]]"
 ---
 Tags: [OSCP]({{< relref "posts/oscp.md" >}})

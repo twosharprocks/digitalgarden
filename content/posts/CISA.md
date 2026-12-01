@@ -3,6 +3,8 @@ title: CISA
 created: 2025-12-28
 updated: 2026-11-23
 status: reference
+tags:
+  - cyber-security
 related:
   - "[[IRAP Assessor]]"
   - "[[CRISC]]"

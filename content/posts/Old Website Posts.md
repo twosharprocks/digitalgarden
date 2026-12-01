@@ -3,6 +3,8 @@ title: "Old Website Posts"
 created: 2025-04-06
 updated: 2026-07-08
 status: seed
+tags:
+  - writing
 related:
   - "[[About]]"
   - "[[Writing]]"

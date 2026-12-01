@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Greece]]"
+related:
+  - "[[Greece]]"
 catalog-type: "cave"
 verification: "researched"
 ---

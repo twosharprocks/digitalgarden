@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Cuba]]"
+related:
+  - "[[Cuba]]"
 catalog-type: "cave"
 verification: "researched"
 ---

@@ -3,6 +3,8 @@ title: "CISA - 3A - IS Acquisition and Development"
 created: 2026-04-26
 updated: 2026-06-28
 status: seed
+tags:
+  - cyber-security
 related:
   - "[[CISA]]"
   - "[[Study]]"

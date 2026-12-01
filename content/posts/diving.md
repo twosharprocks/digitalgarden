@@ -21,7 +21,7 @@ Dive sites, cave regions, exploration notes, gear, trips, photogrammetry, and ca
 
 - [Cave Regions]({{< relref "posts/Cave Regions.md" >}}) - the main geographic index for cave-diving regions, countries, local cave areas, and individual caves or dive sites.
 - [Diving - Gear]({{< relref "posts/Diving - Gear.md" >}}) - gear notes and equipment ideas.
-- [Diving - Ideas]({{< relref "posts/Diving - Ideas.md" >}}) - project ideas, future work, and loose possibilities.
+- Diving - Ideas - project ideas, future work, and loose possibilities.
 - [Diving - Reading]({{< relref "posts/Diving - Reading.md" >}}) - books, articles, and resources to read.
 - [Photogrammetry]({{< relref "posts/photogrammetry.md" >}}) - mapping, survey, and 3D reconstruction notes.
 - Cave Data Ideas - cave data and mapping notes.

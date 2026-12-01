@@ -3,6 +3,8 @@ title: OSCP - PyLoader - Linux
 created: 2026-01-26
 updated: 2025-10-02
 status: seed
+tags:
+  - oscp
 related: "[[Cyber Security]]"
 ---
 # PyLoader

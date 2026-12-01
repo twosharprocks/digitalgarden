@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Malaysia]]"
+related:
+  - "[[Malaysia]]"
 catalog-type: "cave"
 verification: "researched"
 obsidian_aliases:

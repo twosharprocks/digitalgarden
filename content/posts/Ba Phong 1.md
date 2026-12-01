@@ -6,6 +6,8 @@ status: seed
 tags:
   - caving
 region: "[[Vietnam]]"
+related:
+  - "[[Vietnam]]"
 catalog-type: "cave"
 verification: "researched"
 ---
