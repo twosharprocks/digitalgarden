@@ -1,7 +1,7 @@
 ---
 title: 101 Things - Complete List
 created: 2025-10-06
-updated: 2026-10-31
+updated: 2026-12-02
 status: seed
 tags:
   - 101-things
@@ -13,8 +13,8 @@ related:
 Write these up and add links
 - Use wayback machine to recover what you've previously written
 
-Completed: 80
-Remaining: 21
+Completed: 81
+Remaining: 20
 
 1 - Write a Best Seller - *Becoming Martian* & *Cosmic Nomad*
 2 - Swim With... - [Website – 101 Things - 2 Swim With…]({{< relref "posts/Website – 101 Things - 2 Swim With….md" >}})
