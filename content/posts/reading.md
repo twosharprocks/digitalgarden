@@ -12,7 +12,8 @@ related:
 ---
 # Current
 - [x] Finish *The Hotel New Hampshire* (confirmed November 2026)
-- [ ] Read *The Bonfire of the Vanities* on Kindle — the final book on that list.
+- [x] Read *The Bonfire of the Vanities* on Kindle — the final book on that list.
+- Kindle: Ikigai
 - Kindle: Roger's Book
 - Kindle: Tao Te Ching
 - Why the Future Doesn’t Need Us

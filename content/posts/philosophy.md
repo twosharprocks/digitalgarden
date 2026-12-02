@@ -6,7 +6,6 @@ status: tree
 tags:
   - writing
 related:
-  - "[[Philosophy]]"
   - "[[Writing]]"
   - "[[Creativity]]"
   - "[[Personal]]"
@@ -24,6 +23,7 @@ Comics - Write Mini Essays - Ideas about these
 - ***[ZP - Because It's There](https://www.zenpencils.com/comic/mallory/)***
 
 **Principles** 
+- Control nothing, influence everything (nudges)
 - What do you want your life to look like? **Dream MUCH Bigger**
 - **Be very clear on what you love, what you WANT to do vs CAN do, and what are just passing interests**
 - **Priorities** - [Reading]({{< relref "posts/reading.md" >}}), [Writing]({{< relref "posts/writing.md" >}}), [Diving]({{< relref "posts/diving.md" >}}), Study
