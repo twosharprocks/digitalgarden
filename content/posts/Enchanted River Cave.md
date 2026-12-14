@@ -63,7 +63,7 @@ The cave is a siphon and the current will help you on the way in but exiting wil
 - ![Enchanted River Cave Fig 3a](/images/Enchanted%20River%20Cave%20-%20fig-3a.jpg)
 - ![Enchanted River Cave Hinatuan4 Miranda2](/images/Enchanted%20River%20Cave%20-%20hinatuan4_miranda2.jpg)
 - ![Enchanted River Cave Fig 3b](/images/Enchanted%20River%20Cave%20-%20fig-3b.jpg)
-- [Enchanted River Cave - Image 01](https://github.com/twosharprocks/Karst-Database/blob/d6f539534154fcd23f60d0a25899bf7ef553f1d8/Assets/57de47f6faa50cb98245ce8517fbe9a676517fc22c61e863fe6422ea85393d88.webp)
+- [Enchanted River Cave - Image 01](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/57de47f6faa50cb98245ce8517fbe9a676517fc22c61e863fe6422ea85393d88.webp)
 - [854e2197-be45-4e63-b790-3bf321a79d94](https://www.youtube.com/watch?v=DN1G3c-kOFk)
 - [85ddc13c-c986-48db-88f7-38684938e62e](https://www.youtube.com/watch?v=PrsbcCpRusc)
 - [60b8544e-d191-4d90-bdaa-c875d177e34b](https://www.youtube.com/watch?v=4Tc-NAozTXM)

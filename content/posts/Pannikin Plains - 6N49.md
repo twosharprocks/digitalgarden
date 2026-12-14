@@ -29,7 +29,7 @@ address: "National Highway 1, Shire of Dundas, Western Australia, AUS, 6443"
 - ![6N49 Pannikin Plains Image 05](/images/6N49%20-%20Pannikin%20Plains%20-%20Image%2005.jpg)
 
 # Maps
-- [Pannikin Plains - 6N49](https://github.com/twosharprocks/Karst-Database/blob/d6f539534154fcd23f60d0a25899bf7ef553f1d8/Assets/a0906eaeb6c9c3e039d06e4a5eeb8c1b9d1833c1531c3f29623ca816c6661caf.pdf)
+- [Pannikin Plains - 6N49](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/a0906eaeb6c9c3e039d06e4a5eeb8c1b9d1833c1531c3f29623ca816c6661caf.pdf)
 
 # Details
 

@@ -42,4 +42,4 @@ address: "1495, Plurdalsveien, Rana Municipality, Nordland, NOR, 8615"
 ## Images
 - ![Plura Image 02](/images/Plura%20-%20Image%2002.jpg)
 - ![Plura Image 01](/images/Plura%20-%20Image%2001.jpg)
-- [plura_linemap - 9d3cc010-454886a8](https://github.com/twosharprocks/Karst-Database/blob/d6f539534154fcd23f60d0a25899bf7ef553f1d8/Assets/75d2cbda3e4d10a66395e56d031acec1e629ebcb850dae56649a0885e35f0ac9.pdf)
+- [plura_linemap - 9d3cc010-454886a8](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/75d2cbda3e4d10a66395e56d031acec1e629ebcb850dae56649a0885e35f0ac9.pdf)

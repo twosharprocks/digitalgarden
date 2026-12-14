@@ -48,7 +48,7 @@ Open to the public. Entrance fee is required and is paid at the booth in the par
 
 # Maps
 
-- [Dos Palmas - 8d01d665-cde7b827](https://github.com/twosharprocks/Karst-Database/blob/d6f539534154fcd23f60d0a25899bf7ef553f1d8/Assets/58cbf60e046ac743502f08f3d39fc8ff53de8657d9858d539279896d978573df.kml)
+- [Dos Palmas - 8d01d665-cde7b827](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/58cbf60e046ac743502f08f3d39fc8ff53de8657d9858d539279896d978573df.kml)
 
 # References
 

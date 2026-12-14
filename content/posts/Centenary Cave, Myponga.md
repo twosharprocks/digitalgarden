@@ -11,4 +11,4 @@ sub-region: "[[South Australia]]"
 ---
 # References
 
-- Research Paper - [Centenary-Cave-Grant-Gartrell](https://github.com/twosharprocks/Karst-Database/blob/d6f539534154fcd23f60d0a25899bf7ef553f1d8/Assets/cdc9f430b20ebbbc9d448760313b5f341b175fae42a6aee21e03a727df4213f0.pdf)
+- Research Paper - [Centenary-Cave-Grant-Gartrell](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/cdc9f430b20ebbbc9d448760313b5f341b175fae42a6aee21e03a727df4213f0.pdf)

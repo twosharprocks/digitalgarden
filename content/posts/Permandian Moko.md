@@ -32,7 +32,7 @@ about 65 m long ending in a collapse of stones.
 - ![Permandian Moko Permandian Moko](/images/Permandian%20Moko%20-%20Permandian%20Moko.jpg)
 
 ## Images
-- [241 - 67c09ef9-83ed1117](https://github.com/twosharprocks/Karst-Database/blob/d6f539534154fcd23f60d0a25899bf7ef553f1d8/Assets/4dbb8b5b04ef81a3ca7fad15a9922c39cd912241bb4d7595e3378b7de0041257.pdf)
+- [241 - 67c09ef9-83ed1117](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/4dbb8b5b04ef81a3ca7fad15a9922c39cd912241bb4d7595e3378b7de0041257.pdf)
 
 # Details
 

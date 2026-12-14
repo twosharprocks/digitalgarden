@@ -37,4 +37,4 @@ The limestone at Timor is 30 Ma old, formed in a shallow marine environment, and
 # References
 
 ## Images
-- [OSBORNETIMORCAVES1986 - 5a5a249d-862ef963](https://github.com/twosharprocks/Karst-Database/blob/d6f539534154fcd23f60d0a25899bf7ef553f1d8/Assets/ce5dd4f7aba9916e828ee2ef11a130c354883d9412351b0222cec9c2636252e5.pdf)
+- [OSBORNETIMORCAVES1986 - 5a5a249d-862ef963](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/ce5dd4f7aba9916e828ee2ef11a130c354883d9412351b0222cec9c2636252e5.pdf)
