@@ -111,7 +111,6 @@ Cyber security notes, study material, cheat sheets, threat modelling, [OSCP]({{<
 	- [OSCP - Internal - Windows]({{< relref "posts/OSCP - Internal - Windows.md" >}})
 	- [OSCP - Jacko - Windows]({{< relref "posts/OSCP - Jacko - Windows.md" >}})
 	- [OSCP - Kevin - Windows (DNF)]({{< relref "posts/OSCP - Kevin - Windows (DNF).md" >}})
-	- [OSCP - Squid - Windows]({{< relref "posts/OSCP - Squid - Windows.md" >}})
 
 # Other
 ## SecOT+

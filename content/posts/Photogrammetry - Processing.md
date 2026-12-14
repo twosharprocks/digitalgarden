@@ -1,7 +1,7 @@
 ---
 title: Photogrammetry - Processing
 created: 2025-10-19
-updated: 2025-10-30
+updated: 2026-12-10
 status: tree
 tags:
   - caving
@@ -16,6 +16,11 @@ Priorities
 For Will
 - Match Components: Kaidaiula? La Hambe? Madura, Limekiln-McCavity, 
 - Match Drone/Subsurface: Nurina, Madura
+
+Sorting
+- MV Andrew Wilson (on X5)
+- Cocklebiddy
+- Tommy Grahams
 
 ---
 # [Sulawesi]({{< relref "posts/Sulawesi.md" >}})
@@ -69,7 +74,7 @@ For Will
 - Drone: External model complete
 - Surface: Initial alignment complete, requires component matching and connection to drone model
 - Underwater: Requires Data
-#[Mount Gambier - Lower South East]({{< relref "posts/Mount Gambier - Lower South East.md" >}})]
+# [Mount Gambier - Lower South East]({{< relref "posts/Mount Gambier - Lower South East.md" >}})]
 [Tank Cave - 5L230]({{< relref "posts/Tank Cave - 5L230.md" >}}) "Here Be Dragons" - *REALIGN ALL*
 - Underwater: Previously aligned with 13 components, reattempt alignment without generic or reference preselection 
 

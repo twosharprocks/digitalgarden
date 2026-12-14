@@ -1,7 +1,7 @@
 ---
 title: Trip - Murra-Cocklebiddy - 2026 Aug
 created: 2025-10-19
-updated: 2026-09-10
+updated: 2026-12-04
 status: complete
 tags:
   - trips
@@ -24,6 +24,14 @@ related:
   - "[[Planning - Nullarbor]]"
   - "[[Filming - Documentary on Nullarbor]]"
 ---
+# Video Processing
+Murra
+- [ ] 
+Cocklebiddy
+- [ ] 
+Tommy Grahams
+- [ ] 
+
 # Trip Log
 ***Dates: 08-21 to 08-31 (Murra) & 09-01 to 09-12 (Cocklebiddy)***
 - 2026-08-21 Friday: Travel

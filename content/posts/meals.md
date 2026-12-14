@@ -11,7 +11,6 @@ related:
 ---
 # Ideas
 - ["Poached" eggs in a strainer over boiling water](https://www.facebook.com/watch/?ref=saved&v=981608874289839)
-
 # Well Known
 - Vege Pad Thai - Tofu, Carrot, Broccolli, Noodles
 - Parmie - Schnitzel, Tomato Paste, Cheese, + Chips

@@ -1,7 +1,7 @@
 ---
 title: "5L019 - Englebrecht's East"
 created: 2025-11-01
-updated: 2026-11-15
+updated: 2026-12-10
 status: seed
 tags:
   - caving
@@ -53,7 +53,6 @@ This is the canonical East branch record within [Englebrecht's Cave - 5L19-20]({
 TML Data: [Englebrecht's East - EX](https://github.com/twosharprocks/Karst-Database/blob/d6f539534154fcd23f60d0a25899bf7ef553f1d8/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/MNemo_Data/Englebrecht%27s%20East%20-%20EX.tml)
 KML Survey: [Englebrecht's E Extension - KML](https://github.com/twosharprocks/Karst-Database/blob/d6f539534154fcd23f60d0a25899bf7ef553f1d8/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/KML_Data/Englebrecht%27s%20E%20Extension.kml)
 
-- [Englebrecht's E Extension - 19844d72-6d271bdf](https://github.com/twosharprocks/Karst-Database/blob/d6f539534154fcd23f60d0a25899bf7ef553f1d8/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/KML_Data/Englebrecht%27s%20E%20Extension.kml)
 
 # Details
 

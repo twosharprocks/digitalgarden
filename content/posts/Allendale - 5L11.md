@@ -33,13 +33,12 @@ Known as the 'hole in the middle of the road', Allendale is one the of the first
 
 ![5l011 Allendale MAP](/images/5L011%20-%20Allendale%20-%20MAP.gif)
 ![Allendale 740x1024](/images/Allendale-740x1024.jpeg)
-
-## Survey
-[Allendale East - TML](https://github.com/twosharprocks/Karst-Database/blob/d6f539534154fcd23f60d0a25899bf7ef553f1d8/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/MNemo_Data/Allendale%20East.tml) 
-
 - ![5L11 Allendale Contour Map Extracted From A 3D Photogrammetric Model Of Allendale Cave](/images/5L11%20-%20Allendale%20-%20Contour%20map%20extracted%20from%20a%203D%20photogrammetric%20model%20of%20Allendale%20Cave.png)
 - ![5L11 Allendale 1994 Sauss Map Of Allendale Sinkhole](/images/5L11%20-%20Allendale%20-%201994%20SAUSS%20map%20of%20Allendale%20Sinkhole.jpg)
 - ![5L11 Allendale Map Extracted From 3D Photogrammetry Model Of Allendale Cave](/images/5L11%20-%20Allendale%20-%20Map%20extracted%20from%203D%20photogrammetry%20model%20of%20Allendale%20Cave.jpg)
+## Survey
+- [Allendale East - TML](https://github.com/twosharprocks/Karst-Database/blob/d6f539534154fcd23f60d0a25899bf7ef553f1d8/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/MNemo_Data/Allendale%20East.tml) 
+
 
 # References
 

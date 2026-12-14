@@ -143,6 +143,17 @@
       "caving"
     ]
   },
+  "posts/5l0153 - fowlyard cave.md": {
+    "approved": true,
+    "source_title": "5L0153 - Fowlyard Cave",
+    "hugo_title": "5L0153 - Fowlyard Cave",
+    "title": "5L0153 - Fowlyard Cave",
+    "path": "/posts/5l0153---fowlyard-cave/",
+    "url": "https://digitalgarden.joshrichards.com.au/posts/5l0153---fowlyard-cave/",
+    "tags": [
+      "caving"
+    ]
+  },
   "posts/5l019 - englebrecht's east.md": {
     "approved": true,
     "source_title": "5L019 - Englebrecht's East",
@@ -150,6 +161,17 @@
     "title": "5L019 - Englebrecht’s East",
     "path": "/posts/5l019---englebrechts-east/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/5l019---englebrechts-east/",
+    "tags": [
+      "caving"
+    ]
+  },
+  "posts/5l026-27 - five corners cave.md": {
+    "approved": true,
+    "source_title": "5L026-27 - Five Corners Cave",
+    "hugo_title": "5L026-27 - Five Corners Cave",
+    "title": "5L026-27 - Five Corners Cave",
+    "path": "/posts/5l026-27---five-corners-cave/",
+    "url": "https://digitalgarden.joshrichards.com.au/posts/5l026-27---five-corners-cave/",
     "tags": [
       "caving"
     ]
@@ -9091,17 +9113,6 @@
       "caving"
     ]
   },
-  "posts/five corners cave.md": {
-    "approved": true,
-    "source_title": "Five Corners Cave",
-    "hugo_title": "Five Corners Cave",
-    "title": "Five Corners Cave",
-    "path": "/posts/five-corners-cave/",
-    "url": "https://digitalgarden.joshrichards.com.au/posts/five-corners-cave/",
-    "tags": [
-      "caving"
-    ]
-  },
   "posts/five finger mountain spring.md": {
     "approved": true,
     "source_title": "Five Finger Mountain Spring",
@@ -9318,17 +9329,6 @@
     "title": "Foux de la Vis",
     "path": "/posts/foux-de-la-vis/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/foux-de-la-vis/",
-    "tags": [
-      "caving"
-    ]
-  },
-  "posts/fowlyard cave.md": {
-    "approved": true,
-    "source_title": "Fowlyard Cave",
-    "hugo_title": "Fowlyard Cave",
-    "title": "Fowlyard Cave",
-    "path": "/posts/fowlyard-cave/",
-    "url": "https://digitalgarden.joshrichards.com.au/posts/fowlyard-cave/",
     "tags": [
       "caving"
     ]
@@ -23249,17 +23249,6 @@
     "title": "OSCP - Scrutiny - Linux",
     "path": "/posts/oscp---scrutiny---linux/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---scrutiny---linux/",
-    "tags": [
-      "oscp"
-    ]
-  },
-  "posts/oscp - squid - windows.md": {
-    "approved": true,
-    "source_title": "OSCP - Squid - Windows",
-    "hugo_title": "OSCP - Squid - Windows",
-    "title": "OSCP - Squid - Windows",
-    "path": "/posts/oscp---squid---windows/",
-    "url": "https://digitalgarden.joshrichards.com.au/posts/oscp---squid---windows/",
     "tags": [
       "oscp"
     ]

@@ -25,9 +25,9 @@ This is a snapshot of Markdown source files in the vault's `1 - Published` folde
 | Missing `created`                    |     0 |
 | Missing `updated`                    |     0 |
 | Missing `status`                     |     0 |
-| Missing `tags`                       |   2 |
+| Missing `tags`                       |     2 |
 | Missing `title`                      |     0 |
-| Missing `related`                    |    0 |
+| Missing `related`                    |     0 |
 | Empty `related`                      |     0 |
 | `relevant` used instead of `related` |     0 |
 | Duplicate `related` fields           |     0 |

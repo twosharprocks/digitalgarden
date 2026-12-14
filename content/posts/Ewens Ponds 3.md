@@ -1,7 +1,7 @@
 ---
 title: "Ewens Ponds 3"
 created: 2023-02-04
-updated: 2026-10-13
+updated: 2026-12-10
 status: seed
 tags:
   - caving
@@ -46,8 +46,7 @@ No-Mount entry with significant flow pushing out of cave. Dive currently termina
 - **Tidal:** No
 - **Entry type:** Shore
 
-# Maps
-
+# Survey
 
 # References
 
