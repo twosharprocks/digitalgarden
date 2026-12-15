@@ -37,6 +37,4 @@ BC 4/11/2023: Has some potential but needs a lot of clearing and is very high ab
 # References
 
 ## Images
-- ![Unnamed Image 08](/images/Unnamed%20-%20Image%2008.jpg)
-- ![Unnamed Image 14](/images/Unnamed%20-%20Image%2014.jpg)
 - ![Unnamed Image 09](/images/Unnamed%20-%20Image%2009.jpg)
