@@ -47,4 +47,4 @@ The caves have been used by humans for around 45,000 years, demonstrated by the 
 # References
 
 ## Images
-- [Tech_WookeyHoleCave_NikolaVoltasova_100_protected - 34d5f795-d35b68bf](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/a561b4cf90d70e28e0751baff39243fc098c3c3ba9c7651bda4de6541834804c.pdf)
+- [Tech_WookeyHoleCave_NikolaVoltasova_100_protected - 34d5f795-d35b68bf](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Assets/a561b4cf90d70e28e0751baff39243fc098c3c3ba9c7651bda4de6541834804c.pdf)

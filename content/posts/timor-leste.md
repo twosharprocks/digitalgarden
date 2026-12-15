@@ -6459,4 +6459,4 @@ catalog-type: "region"
 
 # References
 
-[Cave Exploration in East Timor - John Brush](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/42fb77907bb4c9f84a44566180cb5d022c5e7cdd00df1fb47af93e1f8dea6c15.pdf)
+[Cave Exploration in East Timor - John Brush](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Assets/42fb77907bb4c9f84a44566180cb5d022c5e7cdd00df1fb47af93e1f8dea6c15.pdf)

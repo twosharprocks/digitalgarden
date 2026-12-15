@@ -38,4 +38,4 @@ The lagoon is open to snorkelling but diving is prohibited without permit.
 
 # Maps
 
-- [Murena - 3fba632a-dd72cf24](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/b757ad624a5c5796bd5eb2375d8ee94e152336f50055a3f5cf2ec1f86a416d16.kml)
+- [Murena - 3fba632a-dd72cf24](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Assets/b757ad624a5c5796bd5eb2375d8ee94e152336f50055a3f5cf2ec1f86a416d16.kml)

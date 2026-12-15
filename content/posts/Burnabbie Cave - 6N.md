@@ -40,7 +40,7 @@ address: "Shire of Dundas, Western Australia, AUS, 6443"
 
 # Maps
 
-- [site - b70bf411-d7500adf](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Regions/Oceania/Australia/6N%20-%20Nullabor%20and%20Roe%20Plains/KML_Data/Burnabbie.kml)
+- [site - b70bf411-d7500adf](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Regions/Oceania/Australia/6N%20-%20Nullabor%20and%20Roe%20Plains/KML_Data/Burnabbie.kml)
 
 # References
 
@@ -53,4 +53,4 @@ address: "Shire of Dundas, Western Australia, AUS, 6443"
 - ![Burnabbie Cave Burnabbie3](/images/Burnabbie%20Cave%20-%20burnabbie3.jpg)
 - ![Burnabbie Cave Burnabbie2](/images/Burnabbie%20Cave%20-%20burnabbie2.jpg)
 - [bf4d38ab-5488-4c39-866d-d20369375d85](https://www.youtube.com/watch?v=VmfhXZqm2Nc)
-- [Burnabbie Map - 996b11bc-d7500adf](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/a9aadc76fd6fe38ce07c6574413a3c2fa7b2c30f7010af45e5fe0b55a5138441.pdf)
+- [Burnabbie Map - 996b11bc-d7500adf](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Assets/a9aadc76fd6fe38ce07c6574413a3c2fa7b2c30f7010af45e5fe0b55a5138441.pdf)

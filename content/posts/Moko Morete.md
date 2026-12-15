@@ -37,7 +37,7 @@ Moko Morete opens in a vast blue hole. An underwater passage to the west can be 
 
 ## Images
 - [31e73218-6412-4257-a482-4fb6787893d8](https://www.youtube.com/watch?v=aM-bPcBeXhA)
-- [241 - 6200ab3d-9ecbad71](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/4dbb8b5b04ef81a3ca7fad15a9922c39cd912241bb4d7595e3378b7de0041257.pdf)
+- [241 - 6200ab3d-9ecbad71](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Assets/4dbb8b5b04ef81a3ca7fad15a9922c39cd912241bb4d7595e3378b7de0041257.pdf)
 
 # Details
 

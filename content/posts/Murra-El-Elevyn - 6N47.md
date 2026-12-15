@@ -31,20 +31,20 @@ There are fixed lines in the side passages, these are shown on the map N47-CEG34
 ## Land use 
 The cave is on Nuytsland Nature Reserve, and specific permission is required to visit the cave. 
 ## Mitch's Maze MNemo Survey
-[6N47 - Murra-El-Elevyn (Porter, 2024) - MAP with Mitchs Maze MNemo Survey](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/4247243be5f8a9005f2fd2dfabb5622e7aa57a4007548c5c6de73a8d00082658.pdf)
-[6N47 - Murra-El-Elevyn (Porter, 2024) - MAP with Mitchs Maze MNemo Survey](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/4247243be5f8a9005f2fd2dfabb5622e7aa57a4007548c5c6de73a8d00082658.pdf)
+[6N47 - Murra-El-Elevyn (Porter, 2024) - MAP with Mitchs Maze MNemo Survey](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Assets/4247243be5f8a9005f2fd2dfabb5622e7aa57a4007548c5c6de73a8d00082658.pdf)
+[6N47 - Murra-El-Elevyn (Porter, 2024) - MAP with Mitchs Maze MNemo Survey](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Assets/4247243be5f8a9005f2fd2dfabb5622e7aa57a4007548c5c6de73a8d00082658.pdf)
 
 ![6N47 Murra El Elevyn (porter, 2024) MAP With Mitchs Maze Mnemo Survey](/images/6N47%20-%20Murra-El-Elevyn%20%28Porter%2C%202024%29%20-%20MAP%20with%20Mitchs%20Maze%20MNemo%20Survey.png)
 ![6N47 Murra El Elevyn (porter, 2024) MAP With Mitchs Maze Mnemo Survey](/images/6N47%20-%20Murra-El-Elevyn%20%28Porter%2C%202024%29%20-%20MAP%20with%20Mitchs%20Maze%20MNemo%20Survey.png)
 
-[6N47 - Murra-El-Elevyn - Mitchs Maze MNemo Survey](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/2263f2e648728af065c46308c64343bec805320cbbaa21424550770f148b5578.csv)
+[6N47 - Murra-El-Elevyn - Mitchs Maze MNemo Survey](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Assets/2263f2e648728af065c46308c64343bec805320cbbaa21424550770f148b5578.csv)
 
 Caves of the Nullarbor 1967 p6 (N47-CEG30047)
 ![6N47 Murra El Elevyn Cegsa N47 Ceg3402](/images/6N47-%20Murra-El-Elevyn%20-%20CEGSA%20-%20N47-CEG3402.jpg)
 ![6N47 Murra El Elevyn Cegsa N47 Ceg3402](/images/6N47-%20Murra-El-Elevyn%20-%20CEGSA%20-%20N47-CEG3402.jpg)
 
-[6N47 - Murra-El-Elevyn (Porter, 2024) (High-Res PDF) - MAP](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Regions/Oceania/Australia/6N%20-%20Nullabor%20and%20Roe%20Plains/Maps/6N47%20-%20Murra-El-Elevyn%20%28Porter%2C%202024%29%20%28High-Res%20PDF%29.pdf)
-[6N47 - Murra-El-Elevyn (Porter, 2024) (High-Res PDF) - MAP](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Regions/Oceania/Australia/6N%20-%20Nullabor%20and%20Roe%20Plains/Maps/6N47%20-%20Murra-El-Elevyn%20%28Porter%2C%202024%29%20%28High-Res%20PDF%29.pdf)
+[6N47 - Murra-El-Elevyn (Porter, 2024) (High-Res PDF) - MAP](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Regions/Oceania/Australia/6N%20-%20Nullabor%20and%20Roe%20Plains/Maps/6N47%20-%20Murra-El-Elevyn%20%28Porter%2C%202024%29%20%28High-Res%20PDF%29.pdf)
+[6N47 - Murra-El-Elevyn (Porter, 2024) (High-Res PDF) - MAP](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Regions/Oceania/Australia/6N%20-%20Nullabor%20and%20Roe%20Plains/Maps/6N47%20-%20Murra-El-Elevyn%20%28Porter%2C%202024%29%20%28High-Res%20PDF%29.pdf)
 
 ![6N47 Murra El Elevyn (porter, 2024) MAP](/images/6N47%20-%20Murra-El-Elevyn%20%28Porter%2C%202024%29%20-%20MAP.png)
 ![6N47 Murra El Elevyn (porter, 2024) MAP](/images/6N47%20-%20Murra-El-Elevyn%20%28Porter%2C%202024%29%20-%20MAP.png)
@@ -79,7 +79,7 @@ Briefing Docs (Dive Addiction)
 - ![Murra El Elevyn Cave Image 03](/images/Murra%20El%20Elevyn%20Cave%20-%20Image%2003.jpg)
 - ![Murra El Elevyn Cave Image 02](/images/Murra%20El%20Elevyn%20Cave%20-%20Image%2002.jpg)
 - ![Murra El Elevyn Cave Image 01](/images/Murra%20El%20Elevyn%20Cave%20-%20Image%2001.jpg)
-- [MurraElElevyn_HP_V1_1 - 2c2b130a-41c22713](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Regions/Oceania/Australia/6N%20-%20Nullabor%20and%20Roe%20Plains/Maps/6N47%20-%20Murra-El-Elevyn%20%28Porter%2C%202024%29%20%28High-Res%20PDF%29.pdf)
+- [MurraElElevyn_HP_V1_1 - 2c2b130a-41c22713](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Regions/Oceania/Australia/6N%20-%20Nullabor%20and%20Roe%20Plains/Maps/6N47%20-%20Murra-El-Elevyn%20%28Porter%2C%202024%29%20%28High-Res%20PDF%29.pdf)
 
 [Crystal Room (Pinger) - Google Maps](https://maps.app.goo.gl/YaeE8gHaV8oD5cMk6)
 [End of 60m Line - Google Maps](https://maps.app.goo.gl/4UaGXjN3uvzmHu2G8)

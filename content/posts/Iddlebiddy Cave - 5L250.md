@@ -49,7 +49,7 @@ The entrance is via a locked hatch that opens to reveal a solution tube about 8m
 
 # Maps
 
-[5L250 - Iddlebiddy survey by Will Passos (Dec 2023)](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L250%20-%20Iddlebiddy%20-%20Will%20Passos%20%28Dec%202023%29.pdf)
+[5L250 - Iddlebiddy survey by Will Passos (Dec 2023)](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L250%20-%20Iddlebiddy%20-%20Will%20Passos%20%28Dec%202023%29.pdf)
 
 ## Survey
 TML Data: Iddlebiddy.tml
@@ -58,7 +58,7 @@ KML Survey: Iddlebiddy.kml
 - ![5l250 Iddlebiddy Cave Diver At The Main Iddlebiddy Tunnel Section](/images/5L250%20-%20Iddlebiddy%20Cave%20-%20Diver%20at%20the%20main%20Iddlebiddy%20tunnel%20section.jpeg)
 - ![5l250 Iddlebiddy Cave 5l250 Iddlebiddy Full Line Survey](/images/5L250%20-%20Iddlebiddy%20Cave%20-%205L250%20-%20Iddlebiddy%20-%20full%20line%20survey.jpg)
 - ![5l250 Iddlebiddy Cave Map Overlay (googlemaps)](/images/5L250%20-%20Iddlebiddy%20Cave%20-%20Map%20Overlay%20%28googlemaps%29.jpeg)
-- [Iddlebiddy - f89d1bdd-5a860a82](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/KML_Data/Iddlebiddy.kml)
+- [Iddlebiddy - f89d1bdd-5a860a82](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/KML_Data/Iddlebiddy.kml)
 
 # References
 
@@ -90,7 +90,7 @@ Iddlebiddy Cave is indeed a valuable cave diving site worthy of considerable pro
 - [df00a6a8-c184-472d-a46e-e5fe00585dc2](https://www.youtube.com/watch?v=DNh7DX5QidQ)
 - [b7a3eb21-0830-4486-8ac6-170a65c335b8](https://www.youtube.com/watch?v=cRxXXUKfOTw)
 - [83ee4507-4180-4626-8e17-698691bf97c7](https://www.youtube.com/watch?v=k3gbjbuN3ps)
-- [Iddlebiddy Map Dec23 - 8c073f79-5a860a82](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L250%20-%20Iddlebiddy%20-%20Will%20Passos%20%28Dec%202023%29.pdf)
+- [Iddlebiddy Map Dec23 - 8c073f79-5a860a82](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L250%20-%20Iddlebiddy%20-%20Will%20Passos%20%28Dec%202023%29.pdf)
 
 # Details
 

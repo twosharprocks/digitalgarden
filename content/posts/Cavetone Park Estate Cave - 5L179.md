@@ -28,7 +28,7 @@ Checked DEC2022 - Found sign reading "L940", dropped down 6m solution tube, iden
 
 # Maps
 
-[5L179 - Caveton Park Estate Cave (Initial Report) - afbf869e-a49bb2e5](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L179%20-%20Caveton%20Park%20Estate%20Cave%20-%20Report%20%28Horne%2C%201981%29.pdf)
+[5L179 - Caveton Park Estate Cave (Initial Report) - afbf869e-a49bb2e5](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L179%20-%20Caveton%20Park%20Estate%20Cave%20-%20Report%20%28Horne%2C%201981%29.pdf)
 
 # References
 
@@ -38,7 +38,7 @@ Checked DEC2022 - Found sign reading "L940", dropped down 6m solution tube, iden
 - ![L0179 Caveton Park Estate Cave Caveton](/images/L0179%20-%20Caveton%20Park%20Estate%20Cave%20-%20caveton.jpg)
 - ![L0179 Caveton Park Estate Cave Caveton2 02](/images/L0179%20-%20Caveton%20Park%20Estate%20Cave%20-%20caveton2%20-%2002.jpg)
 - ![L0179 Caveton Park Estate Cave Caveton 03](/images/L0179%20-%20Caveton%20Park%20Estate%20Cave%20-%20caveton%20-%2003.jpg)
-- [5L179 - Caveton Park Estate Cave (Initial Report) - afbf869e-a49bb2e5](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L179%20-%20Caveton%20Park%20Estate%20Cave%20-%20Report%20%28Horne%2C%201981%29.pdf)
+- [5L179 - Caveton Park Estate Cave (Initial Report) - afbf869e-a49bb2e5](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L179%20-%20Caveton%20Park%20Estate%20Cave%20-%20Report%20%28Horne%2C%201981%29.pdf)
 - ![L0179 Caveton Park Estate Cave Photo 6553701 DJI 101 Jpg 4232433 0 20221223102632 Photo Original 02](/images/L0179%20-%20Caveton%20Park%20Estate%20Cave%20-%20Photo_6553701_DJI_101_jpg_4232433_0_20221223102632_photo_original%20-%2002.jpg)
 - ![L0179 Caveton Park Estate Cave Caveton2](/images/L0179%20-%20Caveton%20Park%20Estate%20Cave%20-%20caveton2.jpg)
 - ![L0179 Caveton Park Estate Cave Caveton 02](/images/L0179%20-%20Caveton%20Park%20Estate%20Cave%20-%20caveton%20-%2002.jpg)
@@ -51,7 +51,7 @@ The prospects of further extensions being discovered are now considered to be re
 - **Forestry SA:** L0939, Thin Roof: N, Fence: N. Dimensions: 0.2m deep. Features: Could join L179; obvious & shallow
 
 ## Images
-- [5L179 - Caveton Park Estate Cave (Initial Report) - afbf869e-a49bb2e5](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L179%20-%20Caveton%20Park%20Estate%20Cave%20-%20Report%20%28Horne%2C%201981%29.pdf)
+- [5L179 - Caveton Park Estate Cave (Initial Report) - afbf869e-a49bb2e5](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Regions/Oceania/Australia/5L%20-%20Mt%20Gambier/Maps/5L179%20-%20Caveton%20Park%20Estate%20Cave%20-%20Report%20%28Horne%2C%201981%29.pdf)
 
 - **LSECR:** Page 348
 This beautiful and relatively unpolluted sinkhole is a large open collapse somewhat akin to SL40 (Hells Hole) and SL10 ([Caroline Sinkhole]({{< relref "posts/Caroline Sinkhole.md" >}})) in appearance, although considerably smaller. It is about 30 x 25 metres in diameter and drops some 23 metres to water level, and it has sheer, rugged sides and large shelves of soft, sandy dune limestone which break away extremely easily.

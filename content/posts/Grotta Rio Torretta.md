@@ -94,4 +94,4 @@ Romano Trevisiol
 ## Images
 - ![Grotta Rio Torretta Rio](/images/Grotta%20Rio%20Torretta%20-%20rio.jpg)
 - ![Grotta Rio Torretta Rio2](/images/Grotta%20Rio%20Torretta%20-%20rio2.jpg)
-- [La risorgenza di Rio Torretta - c480b8b1-3e26cb10](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/b0543650415a8ff9795cfd8bd97a87b835db28228db900a7e769a2388d5bb269.pdf)
+- [La risorgenza di Rio Torretta - c480b8b1-3e26cb10](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Assets/b0543650415a8ff9795cfd8bd97a87b835db28228db900a7e769a2388d5bb269.pdf)

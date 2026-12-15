@@ -62,11 +62,11 @@ https://www.cavediving.net.au/images/articles/maps/5L-230.gif
 - ![5l230 Tank Cave Entrance Pool](/images/5L230%20-%20Tank%20Cave%20-%20Entrance%20pool.jpg)
 - ![5l230 Tank Cave Entrance Hatch](/images/5L230%20-%20Tank%20Cave%20-%20Entrance%20hatch.jpg)
 - ![5l230 Tank Cave Image 01](/images/5L230%20-%20Tank%20Cave%20-%20Image%2001.jpg)
-- [Tank Cave A5 - 528c33f2-7888927e](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/19a243e75dda8bd9ba11b5519d7fdafd60f2c42b79cecbf2066611ce1ca758d1.pdf)
+- [Tank Cave A5 - 528c33f2-7888927e](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Assets/19a243e75dda8bd9ba11b5519d7fdafd60f2c42b79cecbf2066611ce1ca758d1.pdf)
 - [4a8bd27d-66e4-4050-8d37-8b42e8db487d](https://www.youtube.com/watch?v=EfFSlUX302Y)
 - [3185dcc5-657b-48ba-b2d1-0fbcb6cb12f2](https://www.youtube.com/watch?v=lwa4wu3IR2g)
 - [a17b7532-d81d-49a9-b296-f9b597a5c405](https://www.youtube.com/watch?v=lB7pkw38GsA)
-- [Tank Cave A3 - 72bcceb4-7888927e](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/aa66d653ea648e20876d24f7b47cba13e208af41c1822e33489c65b65ce552f8.pdf)
+- [Tank Cave A3 - 72bcceb4-7888927e](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Assets/aa66d653ea648e20876d24f7b47cba13e208af41c1822e33489c65b65ce552f8.pdf)
 
 # Details
 
@@ -97,4 +97,4 @@ https://www.cavediving.net.au/images/articles/maps/5L-230.gif
 
 - ![5l230 Tank Cave High Res Official Map](/images/5L230%20-%20Tank%20Cave%20-%20High%20res%20official%20map.jpg)
 - ![5l230 Tank Cave Official Map](/images/5L230%20-%20Tank%20Cave%20-%20Official%20map.jpg)
-- [site - 474f9c11-7888927e](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/686300af14bef33174b058f8aa0b494fc181335e3d0f977ea6afe72f8d3e8375.kml)
+- [site - 474f9c11-7888927e](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Assets/686300af14bef33174b058f8aa0b494fc181335e3d0f977ea6afe72f8d3e8375.kml)

@@ -41,7 +41,7 @@ BC and MW (27/5/2023). Goes to water, has a pool at end of moderate hard dry ent
 
 # Maps
 
-- [cave_snorkel_road - 1270675c-f213129a](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/8fc5e3f71de478d207032921bb9308d2c79c583a3322702c0880dac5e282fba1.kml)
+- [cave_snorkel_road - 1270675c-f213129a](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Assets/8fc5e3f71de478d207032921bb9308d2c79c583a3322702c0880dac5e282fba1.kml)
 
 # References
 

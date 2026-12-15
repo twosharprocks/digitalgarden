@@ -52,5 +52,5 @@ data_quality_notes: "The opening comparison describes Krubera Cave. The stored a
 - **Wikipedia:** https://en.wikipedia.org/wiki/Veryovkina_Cave
 
 ## Images
-- [Veryovkina Cave - Verëvkina_cave_-_profile_with_surface](https://github.com/twosharprocks/Karst-Database/blob/4a552ab7a8471d02107a04d2ce334f7d501fa291/Assets/95b471c45b6f14b4d8d7a3278d387af7c2e9bc7778330b372fbf2cb9b85b1519.svg)
+- [Veryovkina Cave - Verëvkina_cave_-_profile_with_surface](https://github.com/twosharprocks/Karst-Database/blob/706f65aeffbf94b12d88a0d3767018b7204f046a/Assets/95b471c45b6f14b4d8d7a3278d387af7c2e9bc7778330b372fbf2cb9b85b1519.svg)
 - ![Veryovkina Cave План English (сер)](/images/Veryovkina%20Cave%20-%20%D0%9F%D0%BB%D0%B0%D0%BD_English_%28%D1%81%D0%B5%D1%80%29.jpg)
