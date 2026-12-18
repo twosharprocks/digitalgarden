@@ -5,11 +5,11 @@ updated: 2026-11-22
 status: seed
 tags:
   - 101-things
-related: 
+related:
   - "[[Writing]]"
   - "[[Personal]]"
   - "[[50 Goals (Old Version)]]"
-  - "[[Adventure]]"
+  - "[[Trips - Ideas]]"
   - "[[101 Things - Complete List]]"
   - "[[Book - 101 Things]]"
   - "[[Mini Essay - Ridiculous Bucket List]]"

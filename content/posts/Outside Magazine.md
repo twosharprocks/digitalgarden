@@ -6,7 +6,7 @@ status: seed
 tags:
   - expeditions
 related:
-  - "[[Adventure]]"
+  - "[[Trips - Ideas]]"
   - "[[Exploration]]"
   - Exped
   - "[[Personal]]"

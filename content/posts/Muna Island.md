@@ -41,7 +41,6 @@ location_verification: "The exploratory site suggestions and coordinates in Cave
 - [Adams Spring]({{< relref "posts/Adams Spring.md" >}})
 - [ADHD]({{< relref "posts/ADHD.md" >}})
 - [Admiral's Cave]({{< relref "posts/Admiral's Cave.md" >}})
-- [Adventure]({{< relref "posts/adventure.md" >}})
 - [Aerolito de Paraiso]({{< relref "posts/Aerolito de Paraiso.md" >}})
 - [Afghanistan]({{< relref "posts/Afghanistan.md" >}})
 - [Africa]({{< relref "posts/africa.md" >}})

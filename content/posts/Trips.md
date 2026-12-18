@@ -10,7 +10,6 @@ related:
   - "[[Trips - Ideas]]"
   - "[[Trips]]"
   - "[[Diving]]"
-  - "[[Adventure]]"
   - "[[About]]"
   - "[[Digital Garden]]"
 ---
