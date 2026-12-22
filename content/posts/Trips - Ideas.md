@@ -1,7 +1,7 @@
 ---
 title: Trips - Ideas
 created: 2025-05-01
-updated: 2026-12-18
+updated: 2026-12-22
 status: planning
 tags:
   - trips
@@ -83,13 +83,14 @@ aliases:
 - Not Currently Viable: [Cameroon]({{< relref "posts/cameroon.md" >}}), [Democratic Republic of Congo]({{< relref "posts/Democratic Republic of Congo.md" >}}), [Rwanda]({{< relref "posts/rwanda.md" >}}), [Iran]({{< relref "posts/iran.md" >}}), [Lebanon]({{< relref "posts/lebanon.md" >}}), [China]({{< relref "posts/china.md" >}}) (High Security Impact) [Cuba]({{< relref "posts/cuba.md" >}}) (High Visa Impact), [Venezuela]({{< relref "posts/venezuela.md" >}})
 
 ---
-**This also reminds me of**... 
-
-# Soggy Wombat Safaris
+# Soggy Wombat Safaris - Solo
 - Inspiration from Albie Mangle, Jacques Cousteau, David Attenborough
-- Control membership: Create chat group for upcoming expeditions, purchase merch to get access
-- Create list of people you'd go on expeditions with - Think Murra
-- Different from Bottomline Projects Australia (Registered Charity) 
+
+Peter Buzzacott: "Do your own thing instead of carrying others"
+- Where do you want to explore and share? 
+- How do you document and collect data others can use later?
+- What do you want to do? 
+	- Write books, explore and map caves, cross big distances on foot
 
 Other Folks Doing Similar Things - figure out your own way
 - [Nixie Expeditions](https://nixie-expeditions.com/) - [Facebook](https://www.facebook.com/nixieexpeditions/)
@@ -121,14 +122,10 @@ Other Folks Doing Similar Things - figure out your own way
 	- [Wrecksploration receive donations through Australian Sports Foundation](https://asf.org.au/projects/wrecksploration-inc)
 		- Can we do the same through [ASF (caves.org)](https://caves.org.au/)
 		- Can we also support Cole in Mt Gambier this way? Other Oz regions?
-- Spend 2026 visiting, 2027 taking others?
-	- Like Olwolgin - joined Ryan's trip, then org'd my own since
-
 
 Use this to support good causes
 - [Habitat for Humanity](https://www.habitat.org/ap)
 - Medicines San Frontiers?
-
 # Non-Diving
 Travel Groups for Ideas
 - [Much Better Adventure](https://www.muchbetteradventures.com/) - Good prices and options

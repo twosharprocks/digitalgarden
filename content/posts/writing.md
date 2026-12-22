@@ -1,7 +1,7 @@
 ---
 title: Writing
 created: 2026-06-19
-updated: 2026-10-14
+updated: 2026-12-22
 status: index
 tags:
   - index
@@ -16,9 +16,11 @@ related:
 ---
 Writing, essays, articles, book projects, older website posts, and ideas to return to.
 # Books
+Published
 - *[Becoming Martian](https://www.amazon.com.au/gp/product/B07492C61L/)*
 - *[Cosmic Nomad](https://www.amazon.com.au/gp/product/B08FZRTYDW)*
 
+Development
 - Book - Cave Diving
 - Book - 101 Things
 - Book - Calling ET
