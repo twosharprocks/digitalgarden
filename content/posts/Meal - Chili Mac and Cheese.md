@@ -2,15 +2,16 @@
 title: "Meal - Chili Mac and Cheese"
 source: https://www.instagram.com/p/DJ9TYxzRYfj/
 created: 2026-04-16
-updated: 2026-04-16
-type:
+updated: 2026-12-23
+type: meal
 status: seed
+template: "[[Template - Meals]]"
 tags:
   - meal
   - beef
   - pasta
   - meal-prep
-related: 
+related:
   - "[[Meals]]"
 meal_type: dinner
 cook_method: stovetop
@@ -20,9 +21,10 @@ protein_g: 30
 carbs_g: 45
 fat_g: 20
 macros_note: Estimated from the reel ingredient list
----
+confidence: low
 ---
 # Ingredients
+
 - Olive oil - 1 tbsp
 - Garlic - 2 cloves (minced)
 - Onion - 1 (finely chopped)
@@ -40,6 +42,7 @@ macros_note: Estimated from the reel ingredient list
 	- Pepper
 
 # Directions
+
 1. Heat the olive oil in a large pot and cook the garlic, onion and red bell pepper until softened
 2. Add the ground beef and cook until browned
 3. Stir through the chilli powder, cumin, paprika, salt and pepper
@@ -49,10 +52,20 @@ macros_note: Estimated from the reel ingredient list
 7. Serve hot
 
 # Macros
-- Calories - 510 per serving
+
+Per serving (1/5 of the batch)
+
+*Estimated from the reel ingredient list*
+
+- Calories - 510 kcal
 - Protein - 30g
 - Carbs - 45g
 - Fat - 20g
 
 # Notes
+
 - The reel title was not fully visible from public snippets, but the ingredient pattern matches a chili mac and cheese style dish
+
+# References
+
+- [Original recipe](https://www.instagram.com/p/DJ9TYxzRYfj/)

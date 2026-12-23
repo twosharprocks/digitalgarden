@@ -2,16 +2,17 @@
 title: "Meal - Chicken Alfredo Tortellini"
 source: https://www.instagram.com/p/C3sWSfiAxvw/
 created: 2026-04-16
-updated: 2026-06-30
-type:
+updated: 2026-12-23
+type: meal
 status: seed
+template: "[[Template - Meals]]"
 tags:
   - meal
   - chicken
   - pasta
   - one-pan
   - easy
-related: 
+related:
   - "[[Meals]]"
 meal_type: dinner
 cook_method: stovetop
@@ -21,9 +22,10 @@ protein_g: 44
 carbs_g: 29
 fat_g: 30
 macros_note: Estimated from the reel ingredients
----
+confidence: medium
 ---
 # Ingredients
+
 - Chicken breast - 1 lb
 - Butter - 2 tbsp
 - Garlic - 1 tbsp minced
@@ -39,6 +41,7 @@ macros_note: Estimated from the reel ingredients
 	- Italian seasoning
 
 # Directions
+
 1. Cook the bacon until crisp, then set aside
 2. Season the chicken and cook in the butter until browned and cooked through
 3. Add the garlic and cook briefly until fragrant
@@ -48,10 +51,20 @@ macros_note: Estimated from the reel ingredients
 7. Crumble the bacon over the top and serve
 
 # Macros
-- Calories - 552 per serving
+
+Per serving (1/6 of the batch)
+
+*Estimated from the reel ingredients*
+
+- Calories - 552 kcal
 - Protein - 44g
 - Carbs - 29g
 - Fat - 30g
 
 # Notes
+
 - Macros are estimated from the ingredient list visible in the reel
+
+# References
+
+- [Original recipe](https://www.instagram.com/p/C3sWSfiAxvw/)

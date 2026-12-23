@@ -1,7 +1,7 @@
 ---
 title: "Zarzalones"
 created: 2023-06-29
-updated: 2026-10-13
+updated: 2026-12-23
 status: seed
 tags:
   - caving
@@ -39,6 +39,10 @@ Access is difficult – a 200m long walk down a 100m high cliff. No entrance fee
 The first 20 or so meters of cave which leads one down to a huge habitat that the folks from GAE (who actively explore this system) have set up, has 3 Ts; indeed a pity because it would be a great C1 cave albeit the hard work needed to move the gear. The mail tunnel is huge and drops quickly down from the "Sala GEA" where the habitat is located to 30m in 100m or so of cave. There are a number of smaller and larger (and deeper) circuits that can be enjoyed.
 - **Youtube:** https://www.youtube.com/watch?v=yliP2U5-OMo
 
+Zarzalones Cave, Yunquera (Near Malaga)
+	- The Zarzalones spring, in the Sierra de las Nieves, is located 3 km from Yunquera (Málaga), near the San Pascual power plant. Access is through private properties, so the appropriate permits are required. It can be accessed on all terrain up to about 400 meters from the spring, which involves a 10-minute walk on foot to get there.
+	- It is a spectacular and labyrinthine cave full of galleries with four branches. In one of these branches, the Galería de la Punta, a depth of -63m has been reached. Others do it up to -42m. It is a siphon with many unevenness. Precisely these slopes make the cave a place with a medium-high difficulty for experienced cave divers because you can enter decompression easily. About 40 meters from the entrance is the only dry gallery, about 200m long.
+
 Cueva de Zarzalones, 2020
 
 (Translated from Spanish) 
@@ -64,16 +68,5 @@ Survey Dive in Zarzalones in south Spain with Black Pearl suits (WX300)
 # References
 
 - **Cave Atlas:** http://www.caveatlas.com/systems/system.asp?ID=661&co=ES
-
-- [Spain]({{< relref "posts/spain.md" >}})
-
-# Notes
-
-- Zarzalones Cave, Yunquera (Near Malaga)
-	- The Zarzalones spring, in the Sierra de las Nieves, is located 3 km from Yunquera (Málaga), near the San Pascual power plant. Access is through private properties, so the appropriate permits are required. It can be accessed on all terrain up to about 400 meters from the spring, which involves a 10-minute walk on foot to get there.
-	- It is a spectacular and labyrinthine cave full of galleries with four branches. In one of these branches, the Galería de la Punta, a depth of -63m has been reached. Others do it up to -42m. It is a siphon with many unevenness. Precisely these slopes make the cave a place with a medium-high difficulty for experienced cave divers because you can enter decompression easily. About 40 meters from the entrance is the only dry gallery, about 200m long.
-
-## Links reviewed from Cave Data Ideas
-
-- [Saved Facebook reel 1](https://www.facebook.com/reel/1204780551576935) (content not independently checked)
-- [Saved Facebook reel 2](https://www.facebook.com/reel/1942112919829540) (content not independently checked)
+- [Saved Facebook reel 1](https://www.facebook.com/reel/1204780551576935) 
+- [Saved Facebook reel 2](https://www.facebook.com/reel/1942112919829540) 

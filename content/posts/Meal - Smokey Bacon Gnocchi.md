@@ -2,9 +2,10 @@
 title: "Meal - Smokey Bacon Gnocchi"
 source: https://www.instagram.com/reels/DAV5PRLo8Iv/
 created: 2026-04-16
-updated: 2026-06-30
-type:
+updated: 2026-12-23
+type: meal
 status: seed
+template: "[[Template - Meals]]"
 tags:
   - meal
   - gnocchi
@@ -12,7 +13,7 @@ tags:
   - one-pan
   - meal-prep
   - easy
-related: 
+related:
   - "[[Meals]]"
 meal_type: dinner
 cook_method: stovetop
@@ -24,8 +25,8 @@ fat_g: 16
 macros_note: Estimated from ingredients and similar recipes
 confidence: high
 ---
----
 # Ingredients
+
 - Gnocchi - 500g
 - Bacon - 5–6 rashers (chopped)
 - Lean ground beef or chicken - 400–800g (optional high-protein boost)
@@ -39,6 +40,7 @@ confidence: high
 	- Smoked paprika
 
 # Directions
+
 1. Fry chopped bacon in a large pan until crispy, then set aside
 2. In the same pan, cook garlic and ground meat (if using) until browned
 3. Add zucchini and cook until softened
@@ -48,12 +50,22 @@ confidence: high
 7. Serve hot
 
 # Macros
-- Calories - 520
+
+Per serving (1/4 of the batch)
+
+*Estimated from ingredients and similar recipes*
+
+- Calories - 520 kcal
 - Protein - 45g
 - Carbs - 50g
 - Fat - 16g
 
 # Notes
+
 - Confirmed structure from indexed sources (gnocchi + bacon + tomato base)  
 - Often presented as a high-protein, meal-prep friendly dish  
 - Variations include adding cheese or baking for a crispy top
+
+# References
+
+- [Original recipe](https://www.instagram.com/reels/DAV5PRLo8Iv/)

@@ -2,9 +2,10 @@
 title: "Meal - Honey Garlic Chicken Fried Rice"
 source: https://www.instagram.com/p/DOlMf60EwTk/
 created: 2026-04-16
-updated: 2026-06-30
-type:
+updated: 2026-12-23
+type: meal
 status: seed
+template: "[[Template - Meals]]"
 tags:
   - meal
   - chicken
@@ -13,7 +14,7 @@ tags:
   - meal-prep
   - oven
   - to-try
-related: 
+related:
   - "[[Meals]]"
 meal_type: dinner
 cook_method: oven
@@ -24,7 +25,6 @@ carbs_g: 66.5
 fat_g: 7
 macros_note: From reel caption
 confidence: high
----
 ---
 # Ingredients
 
@@ -57,7 +57,9 @@ confidence: high
 - Cornflour - 1 tsp
 - Water - 80ml
 - Honey - 80g
+
 # Directions
+
 1. Place diced chicken in a bowl and combine with 35ml soy sauce, minced garlic, black pepper, onion powder and garlic powder
 2. Coat chicken with potato starch until evenly covered
 3. Cook chicken until crispy and cooked through (oven or air fryer)
@@ -69,8 +71,25 @@ confidence: high
 9. Fold through crispy chicken and green spring onion
 10. Pour over honey garlic sauce and mix until evenly coated
 11. Portion into 7 servings and serve
+
+# Macros
+
+Per serving (1/7 of the batch)
+
+*From reel caption*
+
+- Calories - 546 kcal
+- Protein - 51g
+- Carbs - 66.5g
+- Fat - 7g
+
 # Notes
+
 - Caption-faithful reconstruction from reel ingredients
 - Uses potato starch to create crispy chicken coating
 - Day-old rice improves texture and prevents clumping
 - Designed as a high-protein meal prep recipe
+
+# References
+
+- [Original recipe](https://www.instagram.com/p/DOlMf60EwTk/)

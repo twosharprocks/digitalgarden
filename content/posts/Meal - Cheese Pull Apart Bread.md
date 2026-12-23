@@ -2,15 +2,16 @@
 title: "Meal - Cheese Pull Apart Bread"
 source: https://www.instagram.com/reels/C_FI0yUxhx9/
 created: 2026-04-16
-updated: 2026-04-16
-type:
+updated: 2026-12-23
+type: meal
 status: seed
+template: "[[Template - Meals]]"
 tags:
   - meal
   - snack
   - oven
   - indulgent
-related: 
+related:
   - "[[Meals]]"
 meal_type: snack
 cook_method: oven
@@ -22,8 +23,8 @@ fat_g: 24
 macros_note: Estimated
 confidence: medium
 ---
----
 # Ingredients
+
 - Bread loaf (sourdough or cob) - 1
 - Mozzarella - 200g (cubed or shredded)
 - Butter - 3 tbsp (melted)
@@ -34,6 +35,7 @@ confidence: medium
 	- Pepper
 
 # Directions
+
 1. Cut the bread in a crosshatch pattern (do not slice all the way through)
 2. Stuff mozzarella into the cuts throughout the loaf
 3. Mix melted butter with garlic and seasoning
@@ -43,12 +45,22 @@ confidence: medium
 7. Serve immediately and pull apart
 
 # Macros
-- Calories - 420
+
+Per serving (1/4 of the batch)
+
+*Estimated*
+
+- Calories - 420 kcal
 - Protein - 14g
 - Carbs - 38g
 - Fat - 24g
 
 # Notes
+
 - Identified based on “cheese pull” style construction
 - Designed for visual melt/stretch rather than high-protein efficiency
 - Best served immediately while cheese is hot and elastic
+
+# References
+
+- [Original recipe](https://www.instagram.com/reels/C_FI0yUxhx9/)

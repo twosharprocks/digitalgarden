@@ -1,16 +1,17 @@
 ---
 title: Meals
 created: 2026-04-16
-updated: 2026-07-17
+updated: 2026-12-23
 status: index
 tags:
-  - meal
   - meal-prep
 related:
   - "[[Personal]]"
+template: "[[Template - Meals]]"
 ---
 # Ideas
 - ["Poached" eggs in a strainer over boiling water](https://www.facebook.com/watch/?ref=saved&v=981608874289839)
+- 
 # Well Known
 - Vege Pad Thai - Tofu, Carrot, Broccolli, Noodles
 - Parmie - Schnitzel, Tomato Paste, Cheese, + Chips
@@ -29,6 +30,7 @@ related:
 - [Meal - Big Mac Toastie]({{< relref "posts/Meal - Big Mac Toastie.md" >}})
 - [Meal - Chicken Pesto Flatbread]({{< relref "posts/Meal - Chicken Pesto Flatbread.md" >}})
 - [Meal - Chili Garlic Noodles]({{< relref "posts/Meal - Chili Garlic Noodles.md" >}})
+- [Meal - Crispy Chicken Rice Paper Bites]({{< relref "posts/Meal - Crispy Chicken Rice Paper Bites.md" >}})
 - [Meal - Feta Fried Egg Tortilla]({{< relref "posts/Meal - Feta Fried Egg Tortilla.md" >}})
 - [Meal - Garlic Butter Jalapeño Popper Croissants]({{< relref "posts/Meal - Garlic Butter Jalapeño Popper Croissants.md" >}})
 - [Meal - Hash Brown Feta Bites]({{< relref "posts/Meal - Hash Brown Feta Bites.md" >}})
@@ -40,7 +42,9 @@ related:
 # To Try
 - [Meal - Air Fryer Nachos]({{< relref "posts/Meal - Air Fryer Nachos.md" >}})
 - [Meal - Cheeseburger Bowls]({{< relref "posts/Meal - Cheeseburger Bowls.md" >}})
+- [Meal - Cheeseburger Wellington]({{< relref "posts/Meal - Cheeseburger Wellington.md" >}})
 - [Meal - Chipotle Beef & Crispy Chorizo Gnocchi]({{< relref "posts/Meal - Chipotle Beef & Crispy Chorizo Gnocchi.md" >}})
+- [Meal - Crispy Chicken Rice Paper Bites]({{< relref "posts/Meal - Crispy Chicken Rice Paper Bites.md" >}})
 - [Meal - Honey BBQ Chicken Mac & Cheese]({{< relref "posts/Meal - Honey BBQ Chicken Mac & Cheese.md" >}})
 - [Meal - Honey Garlic Chicken Fried Rice]({{< relref "posts/Meal - Honey Garlic Chicken Fried Rice.md" >}})
 
@@ -78,6 +82,7 @@ related:
 # Snacks
 - [Meal - Air Fryer Nachos]({{< relref "posts/Meal - Air Fryer Nachos.md" >}})
 - [Meal - Cheese Pull Apart Bread]({{< relref "posts/Meal - Cheese Pull Apart Bread.md" >}})
+- [Meal - Crispy Chicken Rice Paper Bites]({{< relref "posts/Meal - Crispy Chicken Rice Paper Bites.md" >}})
 - [Meal - Garlic Butter Jalapeño Popper Croissants]({{< relref "posts/Meal - Garlic Butter Jalapeño Popper Croissants.md" >}})
 - [Meal - Hash Brown Feta Bites]({{< relref "posts/Meal - Hash Brown Feta Bites.md" >}})
 - [Meal - No-Bake Chocolate Chip Cookie Dough Bars]({{< relref "posts/Meal - No-Bake Chocolate Chip Cookie Dough Bars.md" >}})

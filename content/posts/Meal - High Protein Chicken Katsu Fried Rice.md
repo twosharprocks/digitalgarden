@@ -2,9 +2,10 @@
 title: "Meal - High Protein Chicken Katsu Fried Rice"
 source: https://www.instagram.com/reels/C7172jjI9j0/
 created: 2026-04-16
-updated: 2026-06-30
-type:
+updated: 2026-12-23
+type: meal
 status: seed
+template: "[[Template - Meals]]"
 tags:
   - meal
   - chicken
@@ -13,7 +14,7 @@ tags:
   - meal-prep
   - air-fryer
   - easy
-related: 
+related:
   - "[[Meals]]"
 meal_type: dinner
 cook_method: stovetop
@@ -22,9 +23,8 @@ calories_per_serving: 560
 protein_g: 50
 carbs_g: 60
 fat_g: 12
-macros_note: From reel caption (~560 calories, high protein)
+macros_note: "From reel caption (~560 calories, high protein); treat figures not explicitly attributed to the reel as estimates."
 confidence: high
----
 ---
 # Ingredients
 
@@ -58,12 +58,22 @@ confidence: high
 8. Serve hot
 
 # Macros
-- Calories - 560
+
+Per serving (1/4 of the batch)
+
+*From reel caption (~560 calories, high protein); treat figures not explicitly attributed to the reel as estimates.*
+
+- Calories - 560 kcal
 - Protein - 50g
 - Carbs - 60g
 - Fat - 12g
 
 # Notes
-- Confirmed from reel caption and structure :contentReference[oaicite:3]{index=3}  
+
+- Confirmed from reel caption and structure  
 - Combines Japanese-style chicken katsu with classic fried rice technique  
 - Ideal for high-protein meal prep
+
+# References
+
+- [Original recipe](https://www.instagram.com/reels/C7172jjI9j0/)

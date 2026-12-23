@@ -2,9 +2,10 @@
 title: Meal - Hash Brown Feta Bites
 source: https://www.instagram.com/p/C9EosS0o_Xz/
 created: 2026-04-16
-updated: 2026-07-08
-type:
+updated: 2026-12-23
+type: meal
 status: seed
+template: "[[Template - Meals]]"
 tags:
   - meal
   - snack
@@ -22,8 +23,8 @@ fat_g: 20
 macros_note: Estimated
 confidence: medium
 ---
----
 # Ingredients
+
 - Hash browns (frozen or shredded potato) - 400g
 - Feta cheese - 150g (crumbled or cubed)
 - Egg - 1
@@ -36,6 +37,7 @@ confidence: medium
 	- Paprika
 
 # Directions
+
 1. If using frozen hash browns, thaw slightly
 2. Mix hash browns with egg, seasoning, and optional binder
 3. Form small portions and press feta into the centre (or mix feta through)
@@ -45,12 +47,22 @@ confidence: medium
 7. Serve hot
 
 # Macros
-- Calories - 340
+
+Per serving (1/4 of the batch)
+
+*Estimated*
+
+- Calories - 340 kcal
 - Protein - 12g
 - Carbs - 30g
 - Fat - 20g
 
 # Notes
+
 - Confirmed as a feta + hash brown bite-style recipe
 - Likely variations include coating feta in hash browns or mixing through
 - Good as a snack, side, or brunch item
+
+# References
+
+- [Original recipe](https://www.instagram.com/p/C9EosS0o_Xz/)

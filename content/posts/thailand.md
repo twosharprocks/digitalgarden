@@ -1,7 +1,7 @@
 ---
 title: "Thailand"
 created: 2026-06-19
-updated: 2026-09-11
+updated: 2026-12-23
 status: seed
 tags:
   - caving
@@ -1751,6 +1751,7 @@ related:
 - [Meal - Bolognese Tacos]({{< relref "posts/Meal - Bolognese Tacos.md" >}})
 - [Meal - Cheese Pull Apart Bread]({{< relref "posts/Meal - Cheese Pull Apart Bread.md" >}})
 - [Meal - Cheeseburger Bowls]({{< relref "posts/Meal - Cheeseburger Bowls.md" >}})
+- [Meal - Cheeseburger Wellington]({{< relref "posts/Meal - Cheeseburger Wellington.md" >}})
 - [Meal - Cheesy Bacon Jalapeño Popper Wrap]({{< relref "posts/Meal - Cheesy Bacon Jalapeño Popper Wrap.md" >}})
 - [Meal - Chicken & Chorizo One Pan Rice]({{< relref "posts/Meal - Chicken & Chorizo One Pan Rice.md" >}})
 - [Meal - Chicken Alfredo Tortellini]({{< relref "posts/Meal - Chicken Alfredo Tortellini.md" >}})
@@ -1764,6 +1765,7 @@ related:
 - [Meal - Chorizo Smash Breakfast Tacos]({{< relref "posts/Meal - Chorizo Smash Breakfast Tacos.md" >}})
 - [Meal - Creamy Garlic Chicken Pasta]({{< relref "posts/Meal - Creamy Garlic Chicken Pasta.md" >}})
 - [Meal - Crispy Chicken Loaded Fries]({{< relref "posts/Meal - Crispy Chicken Loaded Fries.md" >}})
+- [Meal - Crispy Chicken Rice Paper Bites]({{< relref "posts/Meal - Crispy Chicken Rice Paper Bites.md" >}})
 - [Meal - Feta Fried Egg Tortilla]({{< relref "posts/Meal - Feta Fried Egg Tortilla.md" >}})
 - [Meal - Garlic Butter Jalapeño Popper Croissants]({{< relref "posts/Meal - Garlic Butter Jalapeño Popper Croissants.md" >}})
 - [Meal - Garlic Honey BBQ Pulled Chicken Tacos]({{< relref "posts/Meal - Garlic Honey BBQ Pulled Chicken Tacos.md" >}})
@@ -4953,6 +4955,7 @@ related:
 - [Meal - Bolognese Tacos]({{< relref "posts/Meal - Bolognese Tacos.md" >}})
 - [Meal - Cheese Pull Apart Bread]({{< relref "posts/Meal - Cheese Pull Apart Bread.md" >}})
 - [Meal - Cheeseburger Bowls]({{< relref "posts/Meal - Cheeseburger Bowls.md" >}})
+- [Meal - Cheeseburger Wellington]({{< relref "posts/Meal - Cheeseburger Wellington.md" >}})
 - [Meal - Cheesy Bacon Jalapeño Popper Wrap]({{< relref "posts/Meal - Cheesy Bacon Jalapeño Popper Wrap.md" >}})
 - [Meal - Chicken & Chorizo One Pan Rice]({{< relref "posts/Meal - Chicken & Chorizo One Pan Rice.md" >}})
 - [Meal - Chicken Alfredo Tortellini]({{< relref "posts/Meal - Chicken Alfredo Tortellini.md" >}})
@@ -4966,6 +4969,7 @@ related:
 - [Meal - Chorizo Smash Breakfast Tacos]({{< relref "posts/Meal - Chorizo Smash Breakfast Tacos.md" >}})
 - [Meal - Creamy Garlic Chicken Pasta]({{< relref "posts/Meal - Creamy Garlic Chicken Pasta.md" >}})
 - [Meal - Crispy Chicken Loaded Fries]({{< relref "posts/Meal - Crispy Chicken Loaded Fries.md" >}})
+- [Meal - Crispy Chicken Rice Paper Bites]({{< relref "posts/Meal - Crispy Chicken Rice Paper Bites.md" >}})
 - [Meal - Feta Fried Egg Tortilla]({{< relref "posts/Meal - Feta Fried Egg Tortilla.md" >}})
 - [Meal - Garlic Butter Jalapeño Popper Croissants]({{< relref "posts/Meal - Garlic Butter Jalapeño Popper Croissants.md" >}})
 - [Meal - Garlic Honey BBQ Pulled Chicken Tacos]({{< relref "posts/Meal - Garlic Honey BBQ Pulled Chicken Tacos.md" >}})
@@ -6454,8 +6458,9 @@ Sakon Nakhon Province (Isan)
 - **Krabi Province (Ao Luk, Phang Nga)** – Extensive karst, known for submerged and semi-submerged cave systems. Popular with tech divers.
 	- Tham Lumphor / Nong Tao karst area (8.381, 98.736)
 		- _Tham Nong Tao / Turtle Swamp Cave_.
-		- ![Thailand Tham Nong Tao.jpg (water)](/images/Thailand%20-%20Tham%20Nong%20Tao.jpg%20%28Water%29.jpg)
+		![Thailand Tham Nong Tao.jpg (water)](/images/Thailand%20-%20Tham%20Nong%20Tao.jpg%20%28Water%29.jpg)
 	- Tham Sra Kaeo (8.168790, 98.807632)
+	- Klang Cave
 - **Trang Province** – Bordering Malaysia, these areas include deep limestone formations with limited but promising cave exploration potential.
 - **Chiang Mai/Chiang Rai** (Northern Thailand) – Contains dry karst systems, some caves may include sumps, but most exploration is land-based.
 

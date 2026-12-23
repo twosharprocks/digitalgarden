@@ -1,7 +1,7 @@
 ---
 title: Philosophy
 created: 2025-12-19
-updated: 2026-10-11
+updated: 2026-12-23
 status: tree
 tags:
   - writing
@@ -36,6 +36,7 @@ Comics - Write Mini Essays - Ideas about these
 	- Cave Explorer, Future Martian, Author, Speaker, Professional Troublemaker
 	- Childhood - Important Things Always Circle Back
 		- [Mini Essay - MechWarrior]({{< relref "posts/Mini Essay - MechWarrior.md" >}}), Far Future, Antarctica, Treehouses in Pine Forests, The Spiral, Everclear, Playing ukulele in park
+		- [Facebook post - "All roads eventually lead back to the interests you had as a child"](https://www.facebook.com/scottstillmanblog/posts/pfbid0d6U4rcFtoojYAvi17JxoQMadVSKmRpiGTy58ZQZzjkgmTyEkecuTLKs1p6zExqzGl) 
 
 **Questions to revisit**
 - What would I do if I suddenly had $2 million? Treat life like an experiment.

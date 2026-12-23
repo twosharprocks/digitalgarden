@@ -2,16 +2,17 @@
 title: "Meal - High Protein Chicken Sausage Breakfast Burritos"
 source: https://www.instagram.com/reels/C_I1c6OpKFo/
 created: 2026-04-16
-updated: 2026-04-16
-type:
+updated: 2026-12-23
+type: meal
 status: seed
+template: "[[Template - Meals]]"
 tags:
   - meal
   - breakfast
   - burrito
   - high-protein
   - meal-prep
-related: 
+related:
   - "[[Meals]]"
 meal_type: breakfast
 cook_method: stovetop
@@ -23,8 +24,8 @@ fat_g: 14
 macros_note: Estimated based on ingredient ratios from reel
 confidence: high
 ---
----
 # Ingredients
+
 - Chicken sausage - 4 links (sliced)
 - Eggs - 6
 - Egg whites - 500ml (approx 16 oz)
@@ -34,12 +35,14 @@ confidence: high
 - Oil spray
 
 # Seasoning
+
 - Salt
 - Pepper
 - Garlic powder
 - Paprika
 
 # Directions
+
 1. Cook chicken sausage in a pan until browned
 2. In a bowl, whisk eggs, egg whites, and cottage cheese together
 3. Pour mixture into pan and scramble until fully cooked
@@ -50,12 +53,22 @@ confidence: high
 8. Optional: toast lightly or store for meal prep
 
 # Macros
-- Calories - 500
+
+Per serving (1 burrito)
+
+*Estimated based on ingredient ratios from reel*
+
+- Calories - 500 kcal
 - Protein - 50g
 - Carbs - 40g
 - Fat - 14g
 
 # Notes
-- Confirmed from indexed ingredient list (chicken sausage + egg whites + cottage cheese) :contentReference[oaicite:3]{index=3}  
+
+- Confirmed from indexed ingredient list (chicken sausage + egg whites + cottage cheese)  
 - Leaner, higher-protein version of breakfast burritos  
 - Ideal for batch cooking and freezing
+
+# References
+
+- [Original recipe](https://www.instagram.com/reels/C_I1c6OpKFo/)

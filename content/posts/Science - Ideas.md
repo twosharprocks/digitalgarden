@@ -1,7 +1,7 @@
 ---
 title: Science - Ideas
 created: 2025-04-06
-updated: 2026-10-19
+updated: 2026-12-23
 status: seed
 tags:
   - ideas
@@ -13,7 +13,7 @@ Be ***curious*** about the universe
 Physics - [Cosmology]({{< relref "posts/Cosmology.md" >}}), Quantum Computing, Information Theory, [Space]({{< relref "posts/space.md" >}}), Mars, and the big strange questions.
 
 ---
-# Book - Calling ET
+- Book - Calling ET
 
 - Solve Physics Problems with Python
 	* [Python - Solar System Simulator](https://pypi.org/project/solarsystem/)
@@ -98,6 +98,7 @@ When the goal is complete, give me a concise report showing what you accomplishe
 
 # Misc
 - State of nuclear fusion research?
+	- [Man who built a nuclear reactor in his basement](https://www.facebook.com/reel/1597642888623951)
 - State of Black hole research?
 - reread brief history of time - genuine love of science
 - This is a return to the power of ideas, over slogging it out in a job to "survive"

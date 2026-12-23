@@ -2,9 +2,10 @@
 title: Meal - High Protein KFC Chicken Bowl
 source: https://www.instagram.com/reels/C-m1IBVyHo1/
 created: 2026-04-16
-updated: 2026-07-17
-type:
+updated: 2026-12-23
+type: meal
 status: seed
+template: "[[Template - Meals]]"
 tags:
   - meal
   - chicken
@@ -23,8 +24,8 @@ fat_g: 12
 macros_note: Estimated (protein aligned with reel claim ~60g)
 confidence: high
 ---
----
 # Ingredients
+
 - Chicken breast - 600g (cubed)
 - Potatoes - 500g (diced or frozen potato cubes)
 - Corn - 1 cup
@@ -39,6 +40,7 @@ confidence: high
 	- Garlic powder
 
 # Directions
+
 1. Coat diced chicken in Greek yogurt and seasoning
 2. Roll in crushed cornflakes or breadcrumbs
 3. Air fry at 190°C for 12–15 minutes until crispy
@@ -48,12 +50,22 @@ confidence: high
 7. Serve hot
 
 # Macros
-- Calories - 520
+
+Per serving (1/4 of the batch)
+
+*Estimated (protein aligned with reel claim ~60g)*
+
+- Calories - 520 kcal
 - Protein - 55g
 - Carbs - 45g
 - Fat - 12g
 
 # Notes
+
 - Based on KFC “Famous Bowl” style structure
-- Reel explicitly frames this as a high-protein alternative (~60g protein) :contentReference[oaicite:1]{index=1}
+- Reel explicitly frames this as a high-protein alternative (~60g protein)
 - Good for meal prep and bulk cooking
+
+# References
+
+- [Original recipe](https://www.instagram.com/reels/C-m1IBVyHo1/)

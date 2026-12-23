@@ -19111,6 +19111,22 @@
       "to-try"
     ]
   },
+  "posts/meal - cheeseburger wellington.md": {
+    "approved": true,
+    "source_title": "Meal - Cheeseburger Wellington",
+    "hugo_title": "Meal - Cheeseburger Wellington",
+    "title": "Meal - Cheeseburger Wellington",
+    "path": "/posts/meal---cheeseburger-wellington/",
+    "url": "https://digitalgarden.joshrichards.com.au/posts/meal---cheeseburger-wellington/",
+    "tags": [
+      "meal",
+      "to-try",
+      "beef",
+      "burger",
+      "puff-pastry",
+      "oven"
+    ]
+  },
   "posts/meal - cheesy bacon jalapeño popper wrap.md": {
     "approved": true,
     "source_title": "Meal - Cheesy Bacon Jalapeño Popper Wrap",
@@ -19288,6 +19304,23 @@
       "meal",
       "chicken",
       "indulgent"
+    ]
+  },
+  "posts/meal - crispy chicken rice paper bites.md": {
+    "approved": true,
+    "source_title": "Meal - Crispy Chicken Rice Paper Bites",
+    "hugo_title": "Meal - Crispy Chicken Rice Paper Bites",
+    "title": "Meal - Crispy Chicken Rice Paper Bites",
+    "path": "/posts/meal---crispy-chicken-rice-paper-bites/",
+    "url": "https://digitalgarden.joshrichards.com.au/posts/meal---crispy-chicken-rice-paper-bites/",
+    "tags": [
+      "meal",
+      "to-try",
+      "chicken",
+      "rice-paper",
+      "air-fryer",
+      "quick",
+      "snack"
     ]
   },
   "posts/meal - feta fried egg tortilla.md": {
@@ -19818,7 +19851,6 @@
     "path": "/posts/meals/",
     "url": "https://digitalgarden.joshrichards.com.au/posts/meals/",
     "tags": [
-      "meal",
       "meal-prep"
     ]
   },

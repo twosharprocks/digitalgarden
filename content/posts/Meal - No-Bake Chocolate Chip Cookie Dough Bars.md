@@ -2,13 +2,14 @@
 title: "Meal - No-Bake Chocolate Chip Cookie Dough Bars"
 source: https://www.facebook.com/groups/easydeliciousrecipe/permalink/1491171465380341
 created: 2026-04-16
-updated: 2026-04-16
-type:
+updated: 2026-12-23
+type: meal
 status: seed
+template: "[[Template - Meals]]"
 tags:
   - meal
   - snack
-related: 
+related:
   - "[[Meals]]"
 meal_type: snack
 cook_method: no-bake
@@ -19,7 +20,6 @@ carbs_g: 45
 fat_g: 24
 macros_note: Estimated from standard recipe
 confidence: medium
----
 ---
 # Ingredients
 
@@ -49,12 +49,22 @@ confidence: medium
 9. Slice into bars and serve
 
 # Macros
-- Calories - 420
+
+Per serving (1 bar)
+
+*Estimated from standard recipe*
+
+- Calories - 420 kcal
 - Protein - 5g
 - Carbs - 45g
 - Fat - 24g
 
 # Notes
-- No-bake and egg-free → safe-to-eat cookie dough style :contentReference[oaicite:2]{index=2}  
+
+- No-bake and egg-free → safe-to-eat cookie dough style  
 - Chill time is essential for firm texture  
-- Can substitute oat/almond flour for a healthier version  
+- Can substitute oat/almond flour for a healthier version
+
+# References
+
+- [Original recipe](https://www.facebook.com/groups/easydeliciousrecipe/permalink/1491171465380341)

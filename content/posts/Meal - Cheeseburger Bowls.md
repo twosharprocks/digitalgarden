@@ -2,9 +2,10 @@
 title: Meal - Cheeseburger Bowls
 source: https://www.instagram.com/p/C9KoaBooGUt/
 created: 2026-04-16
-updated: 2026-07-17
-type:
+updated: 2026-12-23
+type: meal
 status: seed
+template: "[[Template - Meals]]"
 tags:
   - meal
   - beef
@@ -23,8 +24,8 @@ fat_g: 22
 macros_note: Estimated
 confidence: medium
 ---
----
 # Ingredients
+
 - Ground beef - 500g
 - Potatoes (or fries) - 400g
 - Cheese - 1 cup (shredded)
@@ -39,6 +40,7 @@ confidence: medium
 - Pickle juice - 1 tsp
 
 # Directions
+
 1. Cook potatoes or fries until crispy
 2. Cook ground beef with salt and pepper until browned
 3. Mix burger sauce ingredients in a bowl
@@ -46,11 +48,21 @@ confidence: medium
 5. Drizzle with burger sauce and serve
 
 # Macros
-- Calories - 520
+
+Per serving (1/4 of the batch)
+
+*Estimated*
+
+- Calories - 520 kcal
 - Protein - 40g
 - Carbs - 35g
 - Fat - 22g
 
 # Notes
+
 - Identified as cheeseburger-style bowl based on user verification
 - Typical “burger in a bowl” structure (beef + potato base + sauce)
+
+# References
+
+- [Original recipe](https://www.instagram.com/p/C9KoaBooGUt/)

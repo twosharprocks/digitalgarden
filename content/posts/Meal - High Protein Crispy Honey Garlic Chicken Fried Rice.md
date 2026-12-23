@@ -2,9 +2,10 @@
 title: "Meal - High Protein Crispy Honey Garlic Chicken Fried Rice"
 source: https://www.instagram.com/p/DOlMf60EwTk/
 created: 2026-04-16
-updated: 2026-04-16
-type:
+updated: 2026-12-23
+type: meal
 status: seed
+template: "[[Template - Meals]]"
 tags:
   - meal
   - chicken
@@ -12,7 +13,7 @@ tags:
   - high-protein
   - meal-prep
   - air-fryer
-related: 
+related:
   - "[[Meals]]"
 meal_type: dinner
 cook_method: stovetop
@@ -22,9 +23,10 @@ protein_g: 51
 carbs_g: 67
 fat_g: 7
 macros_note: From the reel caption
----
+confidence: medium
 ---
 # Ingredients
+
 - Diced chicken breast - 1.05kg
 - Rice - 700g cooked
 - Garlic - 35ml minced
@@ -37,6 +39,7 @@ macros_note: From the reel caption
 	- Pepper
 
 # Directions
+
 1. Cook or air fry the diced chicken until browned and crispy
 2. Scramble the eggs in a large pan and set aside
 3. Fry the garlic in a little oil until fragrant
@@ -46,10 +49,20 @@ macros_note: From the reel caption
 7. Portion and serve
 
 # Macros
-- Calories - 546 per serving
+
+Per serving (1/7 of the batch)
+
+*From the reel caption*
+
+- Calories - 546 kcal
 - Protein - 51g
 - Carbs - 67g
 - Fat - 7g
 
 # Notes
+
 - Macros come from the reel caption
+
+# References
+
+- [Original recipe](https://www.instagram.com/p/DOlMf60EwTk/)

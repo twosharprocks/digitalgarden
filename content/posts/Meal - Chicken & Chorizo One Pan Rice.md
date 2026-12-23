@@ -2,9 +2,10 @@
 title: "Meal - Chicken & Chorizo One Pan Rice"
 source: https://www.instagram.com/p/C3a3lXLo_E-/
 created: 2026-04-16
-updated: 2026-06-30
-type:
+updated: 2026-12-23
+type: meal
 status: seed
+template: "[[Template - Meals]]"
 tags:
   - meal
   - chicken
@@ -21,11 +22,11 @@ calories_per_serving: 600
 protein_g: 45
 carbs_g: 60
 fat_g: 18
-macros_note: From reel (~600 calories, estimated macros)
+macros_note: "From reel (~600 calories, estimated macros); treat figures not explicitly attributed to the reel as estimates."
 confidence: high
 ---
----
 # Ingredients
+
 - Chicken breast - 600g (diced)
 - Chorizo - 120–150g (sliced)
 - Rice - 250–300g (uncooked, rinsed)
@@ -37,6 +38,7 @@ confidence: high
 - Oil - 1 tbsp
 
 # Seasoning
+
 - Smoked paprika - 2 tsp
 - Garlic powder - 1 tsp
 - Salt
@@ -44,6 +46,7 @@ confidence: high
 - Chilli (optional)
 
 # Directions
+
 1. Heat oil in a large pan and cook chorizo until it releases oils
 2. Add onion, peppers, and garlic, cooking until softened
 3. Add chicken and cook until browned
@@ -54,12 +57,22 @@ confidence: high
 8. Fluff and serve
 
 # Macros
-- Calories - 600
+
+Per serving (1/4 of the batch)
+
+*From reel (~600 calories, estimated macros); treat figures not explicitly attributed to the reel as estimates.*
+
+- Calories - 600 kcal
 - Protein - 45g
 - Carbs - 60g
 - Fat - 18g
 
 # Notes
-- Confirmed from indexed reel + multiple matching recipes :contentReference[oaicite:4]{index=4}  
+
+- Confirmed from indexed reel + multiple matching recipes  
 - Similar to simplified paella-style cooking (one-pan absorption method)  
 - Very strong meal prep option
+
+# References
+
+- [Original recipe](https://www.instagram.com/p/C3a3lXLo_E-/)

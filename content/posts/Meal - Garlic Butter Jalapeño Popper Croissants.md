@@ -2,15 +2,16 @@
 title: "Meal - Garlic Butter Jalapeño Popper Croissants"
 source: https://www.instagram.com/reels/C2I527vxQKp/
 created: 2026-04-16
-updated: 2026-04-16
-type:
+updated: 2026-12-23
+type: meal
 status: seed
+template: "[[Template - Meals]]"
 tags:
   - meal
   - snack
   - quick
   - indulgent
-related: 
+related:
   - "[[Meals]]"
 meal_type: snack
 cook_method: oven
@@ -22,8 +23,8 @@ fat_g: 28
 macros_note: Estimated
 confidence: medium
 ---
----
 # Ingredients
+
 - Jalapeños - 6 (halved, deseeded)
 - Cheddar cheese - 1 cup (shredded)
 - Croissant dough - 1 tube
@@ -32,6 +33,7 @@ confidence: medium
 - Parsley (optional)
 
 # Directions
+
 1. Slice jalapeños in half and remove seeds
 2. Fill each with shredded cheddar cheese
 3. Wrap each jalapeño with croissant dough
@@ -40,11 +42,21 @@ confidence: medium
 6. Garnish with parsley and serve
 
 # Macros
-- Calories - 420
+
+Per serving (1/4 of the batch)
+
+*Estimated*
+
+- Calories - 420 kcal
 - Protein - 12g
 - Carbs - 28g
 - Fat - 28g
 
 # Notes
+
 - Originally misclassified as a chicken caesar bowl — corrected based on reel content
 - High-fat, indulgent snack rather than high-protein meal
+
+# References
+
+- [Original recipe](https://www.instagram.com/reels/C2I527vxQKp/)

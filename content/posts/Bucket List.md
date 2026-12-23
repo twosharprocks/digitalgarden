@@ -1,7 +1,7 @@
 ---
 title: Bucket List
 created: 2025-04-01
-updated: 2026-11-22
+updated: 2026-12-23
 status: seed
 tags:
   - 101-things
@@ -77,7 +77,7 @@ related:
 	- 9? 
 	- 10?
 - Create art that moves people
-	- **360 Cave CR Experience**
+	- **360 Cave VR Experience**
 	- [Cave Diving TV Show]({{< relref "posts/Cave Diving TV Show.md" >}})
 # ***Experience***
 - Live - Ask yourself where you want to be and why?

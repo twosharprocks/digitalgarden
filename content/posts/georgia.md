@@ -1,7 +1,7 @@
 ---
 title: "Georgia"
 created: 2026-06-19
-updated: 2026-09-11
+updated: 2026-12-23
 status: seed
 tags:
   - caving
@@ -1751,6 +1751,7 @@ related:
 - [Meal - Bolognese Tacos]({{< relref "posts/Meal - Bolognese Tacos.md" >}})
 - [Meal - Cheese Pull Apart Bread]({{< relref "posts/Meal - Cheese Pull Apart Bread.md" >}})
 - [Meal - Cheeseburger Bowls]({{< relref "posts/Meal - Cheeseburger Bowls.md" >}})
+- [Meal - Cheeseburger Wellington]({{< relref "posts/Meal - Cheeseburger Wellington.md" >}})
 - [Meal - Cheesy Bacon Jalapeño Popper Wrap]({{< relref "posts/Meal - Cheesy Bacon Jalapeño Popper Wrap.md" >}})
 - [Meal - Chicken & Chorizo One Pan Rice]({{< relref "posts/Meal - Chicken & Chorizo One Pan Rice.md" >}})
 - [Meal - Chicken Alfredo Tortellini]({{< relref "posts/Meal - Chicken Alfredo Tortellini.md" >}})
@@ -1764,6 +1765,7 @@ related:
 - [Meal - Chorizo Smash Breakfast Tacos]({{< relref "posts/Meal - Chorizo Smash Breakfast Tacos.md" >}})
 - [Meal - Creamy Garlic Chicken Pasta]({{< relref "posts/Meal - Creamy Garlic Chicken Pasta.md" >}})
 - [Meal - Crispy Chicken Loaded Fries]({{< relref "posts/Meal - Crispy Chicken Loaded Fries.md" >}})
+- [Meal - Crispy Chicken Rice Paper Bites]({{< relref "posts/Meal - Crispy Chicken Rice Paper Bites.md" >}})
 - [Meal - Feta Fried Egg Tortilla]({{< relref "posts/Meal - Feta Fried Egg Tortilla.md" >}})
 - [Meal - Garlic Butter Jalapeño Popper Croissants]({{< relref "posts/Meal - Garlic Butter Jalapeño Popper Croissants.md" >}})
 - [Meal - Garlic Honey BBQ Pulled Chicken Tacos]({{< relref "posts/Meal - Garlic Honey BBQ Pulled Chicken Tacos.md" >}})
@@ -4953,6 +4955,7 @@ related:
 - [Meal - Bolognese Tacos]({{< relref "posts/Meal - Bolognese Tacos.md" >}})
 - [Meal - Cheese Pull Apart Bread]({{< relref "posts/Meal - Cheese Pull Apart Bread.md" >}})
 - [Meal - Cheeseburger Bowls]({{< relref "posts/Meal - Cheeseburger Bowls.md" >}})
+- [Meal - Cheeseburger Wellington]({{< relref "posts/Meal - Cheeseburger Wellington.md" >}})
 - [Meal - Cheesy Bacon Jalapeño Popper Wrap]({{< relref "posts/Meal - Cheesy Bacon Jalapeño Popper Wrap.md" >}})
 - [Meal - Chicken & Chorizo One Pan Rice]({{< relref "posts/Meal - Chicken & Chorizo One Pan Rice.md" >}})
 - [Meal - Chicken Alfredo Tortellini]({{< relref "posts/Meal - Chicken Alfredo Tortellini.md" >}})
@@ -4966,6 +4969,7 @@ related:
 - [Meal - Chorizo Smash Breakfast Tacos]({{< relref "posts/Meal - Chorizo Smash Breakfast Tacos.md" >}})
 - [Meal - Creamy Garlic Chicken Pasta]({{< relref "posts/Meal - Creamy Garlic Chicken Pasta.md" >}})
 - [Meal - Crispy Chicken Loaded Fries]({{< relref "posts/Meal - Crispy Chicken Loaded Fries.md" >}})
+- [Meal - Crispy Chicken Rice Paper Bites]({{< relref "posts/Meal - Crispy Chicken Rice Paper Bites.md" >}})
 - [Meal - Feta Fried Egg Tortilla]({{< relref "posts/Meal - Feta Fried Egg Tortilla.md" >}})
 - [Meal - Garlic Butter Jalapeño Popper Croissants]({{< relref "posts/Meal - Garlic Butter Jalapeño Popper Croissants.md" >}})
 - [Meal - Garlic Honey BBQ Pulled Chicken Tacos]({{< relref "posts/Meal - Garlic Honey BBQ Pulled Chicken Tacos.md" >}})
@@ -6435,3 +6439,4 @@ Sataplia and [Tskaltubo](https://en.wikipedia.org/wiki/Tsqaltubo) Karst
 
 https://en.wikipedia.org/wiki/Tsqaltubo
 https://www.instagram.com/caving_georgia/?hl=en
+[Speleo Club - EGRSI](https://www.facebook.com/CLUBEGRISI)
