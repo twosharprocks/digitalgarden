@@ -150,6 +150,66 @@
     
       <article class="post on-list">
         <h2 class="post-title">
+          <a href="/posts/script---powershell---ad-groupmembers/">Script - PowerShell - AD-GroupMembers</a>
+        </h2>
+        <div class="post-meta"></div>
+
+        
+          <span class="post-tags">
+            
+            #<a href="/tags/script/">script</a>&nbsp;
+            
+          </span>
+        
+
+        
+
+
+        <div class="post-content">
+          
+            # List AD accounts assigned to a member group function Find-GroupMembers { $GroupName = Read-Host &amp;#34;Enter the member group name to search&amp;#34; $OU = Read-Host &amp;#34;Enter the Organisational Unit to search&amp;#34; $Users = Get-ADUser -Filter * -SearchBase $OU foreach ($User in $Users) { # Check if the …
+          
+        </div>
+
+        
+           <div>
+            <a class="read-more button inline" href="/posts/script---powershell---ad-groupmembers/">[Read more]</a>
+          </div>
+        
+      </article>
+    
+      <article class="post on-list">
+        <h2 class="post-title">
+          <a href="/posts/script---powershell---ad-misc/">Script - PowerShell - AD-Misc</a>
+        </h2>
+        <div class="post-meta"></div>
+
+        
+          <span class="post-tags">
+            
+            #<a href="/tags/script/">script</a>&nbsp;
+            
+          </span>
+        
+
+        
+
+
+        <div class="post-content">
+          
+            # Set or change an employeeID function set-employeeID { $username = Read-Host &amp;#34;Enter username to add employeeID to&amp;#34; $employeeID = Read-Host &amp;#34;Enter employeeID for $username&amp;#34; Set-ADUser -Identity $username -Replace @{employeeID=&amp;#34;$employeeID&amp;#34;} } # Set or change …
+          
+        </div>
+
+        
+           <div>
+            <a class="read-more button inline" href="/posts/script---powershell---ad-misc/">[Read more]</a>
+          </div>
+        
+      </article>
+    
+      <article class="post on-list">
+        <h2 class="post-title">
           <a href="/posts/script---powershell---ad-newuser/">Script - PowerShell - AD-NewUser</a>
         </h2>
         <div class="post-meta"></div>
@@ -234,66 +294,6 @@
         
            <div>
             <a class="read-more button inline" href="/posts/script---powershell---ad-oumaintenance/">[Read more]</a>
-          </div>
-        
-      </article>
-    
-      <article class="post on-list">
-        <h2 class="post-title">
-          <a href="/posts/script---powershell---archive-userfiles/">Script - PowerShell - Archive-UserFiles</a>
-        </h2>
-        <div class="post-meta"></div>
-
-        
-          <span class="post-tags">
-            
-            #<a href="/tags/script/">script</a>&nbsp;
-            
-          </span>
-        
-
-        
-
-
-        <div class="post-content">
-          
-            # Create an archive for user files, search directories for folders titled with variations of the user&amp;#39;s name, # then offer to copy/delete/ignore the files to the recently created archive function New-Archive { $firstName = Read-Host &amp;#34;Enter User First Name&amp;#34; $lastName = Read-Host …
-          
-        </div>
-
-        
-           <div>
-            <a class="read-more button inline" href="/posts/script---powershell---archive-userfiles/">[Read more]</a>
-          </div>
-        
-      </article>
-    
-      <article class="post on-list">
-        <h2 class="post-title">
-          <a href="/posts/script---powershell---servicedesk/">Script - PowerShell - ServiceDesk</a>
-        </h2>
-        <div class="post-meta"></div>
-
-        
-          <span class="post-tags">
-            
-            #<a href="/tags/script/">script</a>&nbsp;
-            
-          </span>
-        
-
-        
-
-
-        <div class="post-content">
-          
-            # Check a laptop&amp;#39;s battery health powercfg /batteryreport /output &amp;#34;filepath eg. C:\Documents\Battery-Report.html&amp;#34; ### # boot-time # Remotely check another system&amp;#39;s boot time function find-boottime { $servicetag = Read-Host &amp;#34;Enter service tag&amp;#34; SystemInfo /s $servicetag | find …
-          
-        </div>
-
-        
-           <div>
-            <a class="read-more button inline" href="/posts/script---powershell---servicedesk/">[Read more]</a>
           </div>
         
       </article>
