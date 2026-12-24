@@ -1,7 +1,7 @@
 ---
 title: "Brazil"
 created: 2026-06-19
-updated: 2026-09-11
+updated: 2026-12-24
 status: seed
 tags:
   - caving
@@ -1743,6 +1743,7 @@ related:
 - [Mcbride's Slough]({{< relref "posts/Mcbride's Slough.md" >}})
 - [McKay's Shaft - 5L125 - CLOSED]({{< relref "posts/McKay's Shaft - 5L125 - CLOSED.md" >}})
 - [Meal - Air Fryer Chicken Burritos]({{< relref "posts/Meal - Air Fryer Chicken Burritos.md" >}})
+- [Meal - Air Fryer Mozzarella & Chorizo Potato Cake]({{< relref "posts/Meal - Air Fryer Mozzarella & Chorizo Potato Cake.md" >}})
 - [Meal - Air Fryer Nachos]({{< relref "posts/Meal - Air Fryer Nachos.md" >}})
 - [Meal - Arayes]({{< relref "posts/Meal - Arayes.md" >}})
 - [Meal - Beef Bulgogi Burrito]({{< relref "posts/Meal - Beef Bulgogi Burrito.md" >}})
@@ -1766,6 +1767,7 @@ related:
 - [Meal - Creamy Garlic Chicken Pasta]({{< relref "posts/Meal - Creamy Garlic Chicken Pasta.md" >}})
 - [Meal - Crispy Chicken Loaded Fries]({{< relref "posts/Meal - Crispy Chicken Loaded Fries.md" >}})
 - [Meal - Crispy Chicken Rice Paper Bites]({{< relref "posts/Meal - Crispy Chicken Rice Paper Bites.md" >}})
+- [Meal - Crispy Garlic Parmesan Chicken]({{< relref "posts/Meal - Crispy Garlic Parmesan Chicken.md" >}})
 - [Meal - Feta Fried Egg Tortilla]({{< relref "posts/Meal - Feta Fried Egg Tortilla.md" >}})
 - [Meal - Garlic Butter Jalapeño Popper Croissants]({{< relref "posts/Meal - Garlic Butter Jalapeño Popper Croissants.md" >}})
 - [Meal - Garlic Honey BBQ Pulled Chicken Tacos]({{< relref "posts/Meal - Garlic Honey BBQ Pulled Chicken Tacos.md" >}})
@@ -4947,6 +4949,7 @@ related:
 - [Mcbride's Slough]({{< relref "posts/Mcbride's Slough.md" >}})
 - [McKay's Shaft - 5L125 - CLOSED]({{< relref "posts/McKay's Shaft - 5L125 - CLOSED.md" >}})
 - [Meal - Air Fryer Chicken Burritos]({{< relref "posts/Meal - Air Fryer Chicken Burritos.md" >}})
+- [Meal - Air Fryer Mozzarella & Chorizo Potato Cake]({{< relref "posts/Meal - Air Fryer Mozzarella & Chorizo Potato Cake.md" >}})
 - [Meal - Air Fryer Nachos]({{< relref "posts/Meal - Air Fryer Nachos.md" >}})
 - [Meal - Arayes]({{< relref "posts/Meal - Arayes.md" >}})
 - [Meal - Beef Bulgogi Burrito]({{< relref "posts/Meal - Beef Bulgogi Burrito.md" >}})
@@ -4970,6 +4973,7 @@ related:
 - [Meal - Creamy Garlic Chicken Pasta]({{< relref "posts/Meal - Creamy Garlic Chicken Pasta.md" >}})
 - [Meal - Crispy Chicken Loaded Fries]({{< relref "posts/Meal - Crispy Chicken Loaded Fries.md" >}})
 - [Meal - Crispy Chicken Rice Paper Bites]({{< relref "posts/Meal - Crispy Chicken Rice Paper Bites.md" >}})
+- [Meal - Crispy Garlic Parmesan Chicken]({{< relref "posts/Meal - Crispy Garlic Parmesan Chicken.md" >}})
 - [Meal - Feta Fried Egg Tortilla]({{< relref "posts/Meal - Feta Fried Egg Tortilla.md" >}})
 - [Meal - Garlic Butter Jalapeño Popper Croissants]({{< relref "posts/Meal - Garlic Butter Jalapeño Popper Croissants.md" >}})
 - [Meal - Garlic Honey BBQ Pulled Chicken Tacos]({{< relref "posts/Meal - Garlic Honey BBQ Pulled Chicken Tacos.md" >}})
@@ -6434,3 +6438,7 @@ Contact Joffer Fernandes - d'Iraquara region
 # References
 
 SBAE Mapping - https://www.facebook.com/gabriel.hez.54/posts/pfbid02S26UKjGh8tUZd7SFHtRkoT3gZBkgFe96xADZc4kHi7SgbGCaTiEtH91ZSrXwECD1l
+
+Terra Ronca Expedition with [Wolff Diving (Tulum)](https://wolffdiving.com/)
+- [Instagram Post](https://www.instagram.com/p/DYaEMQ3RodJ0o1f-F-bPS3lbl5vF1ZeBSjRq6g0/)
+- 

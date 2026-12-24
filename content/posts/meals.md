@@ -20,6 +20,7 @@ template: "[[Template - Meals]]"
 - Nachos - Corn Chips, Mince, Beans, Cheese
 # Easy
 - [Meal - Chicken Alfredo Tortellini]({{< relref "posts/Meal - Chicken Alfredo Tortellini.md" >}})
+- [Meal - Crispy Garlic Parmesan Chicken]({{< relref "posts/Meal - Crispy Garlic Parmesan Chicken.md" >}})
 - [Meal - Giant Chicken Poppers]({{< relref "posts/Meal - Giant Chicken Poppers.md" >}})
 - [Meal - High Protein Chicken Katsu Fried Rice]({{< relref "posts/Meal - High Protein Chicken Katsu Fried Rice.md" >}})
 - [Meal - High Protein Mexican Bowl]({{< relref "posts/Meal - High Protein Mexican Bowl.md" >}})
@@ -40,11 +41,13 @@ template: "[[Template - Meals]]"
 - [Meal - Spicy Peanut Dumplings]({{< relref "posts/Meal - Spicy Peanut Dumplings.md" >}})
 
 # To Try
+- [Meal - Air Fryer Mozzarella & Chorizo Potato Cake]({{< relref "posts/Meal - Air Fryer Mozzarella & Chorizo Potato Cake.md" >}})
 - [Meal - Air Fryer Nachos]({{< relref "posts/Meal - Air Fryer Nachos.md" >}})
 - [Meal - Cheeseburger Bowls]({{< relref "posts/Meal - Cheeseburger Bowls.md" >}})
 - [Meal - Cheeseburger Wellington]({{< relref "posts/Meal - Cheeseburger Wellington.md" >}})
 - [Meal - Chipotle Beef & Crispy Chorizo Gnocchi]({{< relref "posts/Meal - Chipotle Beef & Crispy Chorizo Gnocchi.md" >}})
 - [Meal - Crispy Chicken Rice Paper Bites]({{< relref "posts/Meal - Crispy Chicken Rice Paper Bites.md" >}})
+- [Meal - Crispy Garlic Parmesan Chicken]({{< relref "posts/Meal - Crispy Garlic Parmesan Chicken.md" >}})
 - [Meal - Honey BBQ Chicken Mac & Cheese]({{< relref "posts/Meal - Honey BBQ Chicken Mac & Cheese.md" >}})
 - [Meal - Honey Garlic Chicken Fried Rice]({{< relref "posts/Meal - Honey Garlic Chicken Fried Rice.md" >}})
 
@@ -95,6 +98,7 @@ template: "[[Template - Meals]]"
 - [Meal - Chicken Gnocchi Soup]({{< relref "posts/Meal - Chicken Gnocchi Soup.md" >}})
 - [Meal - Chorizo Smash Breakfast Tacos]({{< relref "posts/Meal - Chorizo Smash Breakfast Tacos.md" >}})
 - [Meal - Creamy Garlic Chicken Pasta]({{< relref "posts/Meal - Creamy Garlic Chicken Pasta.md" >}})
+- [Meal - Crispy Garlic Parmesan Chicken]({{< relref "posts/Meal - Crispy Garlic Parmesan Chicken.md" >}})
 - [Meal - Giant Chicken Poppers]({{< relref "posts/Meal - Giant Chicken Poppers.md" >}})
 - [Meal - Hash Brown, Halloumi & Chorizo Hash]({{< relref "posts/Meal - Hash Brown, Halloumi & Chorizo Hash.md" >}})
 - [Meal - Healthy Chicken Nuggets]({{< relref "posts/Meal - Healthy Chicken Nuggets.md" >}})
