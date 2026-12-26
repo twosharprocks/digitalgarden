@@ -112,7 +112,7 @@ Remaining: 20
 92 - Own an Original Work of Art - Leo's Painting
 93 - Complete the Monopoly Board Pub Crawl - Twice: 1st with Matilda, 2nd with RM
 - [Website - 101 Things - Drinking (34, 65 & 93)]({{< relref "posts/Website - 101 Things - Drinking (34, 65 & 93).md" >}})
-94 - Get Something Named After You - JAM Cave, [La Ode Palsu]({{< relref "posts/La Ode Palsu.md" >}})
+94 - Get Something Named After You - JAM Cave, [La Ode Palsu](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/La%20Ode%20Palsu.md)
 95 - Get Revenge - [Website - 101 Things - School Stupidity (10, 21, 83 & 95)]({{< relref "posts/Website - 101 Things - School Stupidity (10, 21, 83 & 95).md" >}})
 96 - Be an Extra in a Film - [Website - 101 Things - Attention Whore (15, 35 & 96)]({{< relref "posts/Website - 101 Things - Attention Whore (15, 35 & 96).md" >}})
 97 - Live Out of a Van - Iceland, US Trip, Mt Gambier, VW Transporter

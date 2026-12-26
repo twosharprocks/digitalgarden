@@ -6,12 +6,12 @@ status: index
 tags:
   - index
 related:
-  - "[[Cave Regions]]"
+  - "[Cave Regions](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Cave%20Regions.md)"
   - "[[Diving - Gear]]"
   - "[[Diving - Ideas]]"
   - "[[Diving - Reading]]"
   - "[[Photogrammetry]]"
-  - "[[Cave Data Ideas]]"
+  - "Cave Data Ideas"
   - "[[Exploration]]"
   - "[[Caving - Ideas]]"
   - "[[About]]"
@@ -19,7 +19,7 @@ related:
 ---
 Dive sites, cave regions, exploration notes, gear, trips, photogrammetry, and cave-diving projects.
 
-- [Cave Regions]({{< relref "posts/Cave Regions.md" >}}) - the main geographic index for cave-diving regions, countries, local cave areas, and individual caves or dive sites.
+- [Cave Regions](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Cave%20Regions.md) - the main geographic index for cave-diving regions, countries, local cave areas, and individual caves or dive sites.
 - [Diving - Gear]({{< relref "posts/Diving - Gear.md" >}}) - gear notes and equipment ideas.
 - Diving - Ideas - project ideas, future work, and loose possibilities.
 - [Diving - Reading]({{< relref "posts/Diving - Reading.md" >}}) - books, articles, and resources to read.

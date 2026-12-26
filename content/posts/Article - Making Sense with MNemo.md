@@ -12,9 +12,9 @@ related:
   - "[[Caving - Ideas]]"
   - "[[Writing]]"
   - "[[Diving]]"
-  - "[[5L20 - Englebrecht's West]]"
-  - "[[Englebrecht's Cave - 5L19-20]]"
-  - "[[5L019 - Englebrecht's East]]"
+  - "[5L20 - Englebrecht's West](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Mount%20Gambier%20-%20Lower%20South%20East/5L20%20-%20Englebrecht%27s%20West.md)"
+  - "[Englebrecht's Cave - 5L19-20](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Mount%20Gambier%20-%20Lower%20South%20East/Englebrecht%27s%20Cave%20-%205L19-20.md)"
+  - "[5L019 - Englebrecht's East](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Mount%20Gambier/5L019%20-%20Englebrecht%27s%20East.md)"
   - "[[Exploration]]"
 ---
 Reference: https://soggywombats.com.au/2024/04/15/making-sense-with-mnemo/
@@ -76,6 +76,6 @@ However, the biggest surprise from all this surveying came from one of the "smal
 ![5L019 Englebrecht's East Satellite (Richards, 2022) MAP](5L019 - Englebrecht's East - Satellite (Richards, 2022) - MAP.jpg)
 `Surveying the Englebrecht’s East Extension (in blue and yellow)`
 
-The MNemo can't take full credit for this discovery - the search for something at the back of [Englebrecht's East]({{< relref "posts/Englebrecht's East.md" >}}) started in late 2019 after I read one of Ian Lewis's 2010 Guidelines articles on cave geology, and has involved a whole lot of really unpleasant wetsuit-destroying dry caving over the last two years I've been back in Mount Gambier. The one thing the MNemo has done however has made surveying this [Englebrecht's East Extension]({{< relref "posts/Englebrecht's East Extension.md" >}}) (EEX) an absolute breeze. Some sections of EEX are especially nasty - notably the "Caterpillar" (a series of drops from the entrance that lead to the first big room, aka "The Garden"), the "Curiouser & Curiouser" restriction on the Southern branch, and the rockpile between "Tweedledee" and the "Walrus Room". Squeezing through gnarly new cave in a wetsuit and 7s is challenging enough, so being able to simply push a magic black box along the line has made a difficult survey significantly simpler and safer.
+The MNemo can't take full credit for this discovery - the search for something at the back of [Englebrecht's East](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Mount%20Gambier%20-%20Lower%20South%20East/Englebrecht%27s%20East.md) started in late 2019 after I read one of Ian Lewis's 2010 Guidelines articles on cave geology, and has involved a whole lot of really unpleasant wetsuit-destroying dry caving over the last two years I've been back in Mount Gambier. The one thing the MNemo has done however has made surveying this [Englebrecht's East Extension](https://github.com/twosharprocks/Karst-Database/blob/main/Records/South%20Australia/Englebrecht%27s%20East%20Extension.md) (EEX) an absolute breeze. Some sections of EEX are especially nasty - notably the "Caterpillar" (a series of drops from the entrance that lead to the first big room, aka "The Garden"), the "Curiouser & Curiouser" restriction on the Southern branch, and the rockpile between "Tweedledee" and the "Walrus Room". Squeezing through gnarly new cave in a wetsuit and 7s is challenging enough, so being able to simply push a magic black box along the line has made a difficult survey significantly simpler and safer.
 
 After 18 months of quiet but persistent work though, I've managed to survey most of Mount Gambier's known & rated caves with the MNemo. The next challenge will be to see how accurate and effective the MNemo is when faced with the far longer caves on the Nullabor and Roe Plains. But if the data from Mount Gambier is anything to go by, I'm sure we'll learn all sorts of interesting things and maybe even discover some new tunnels too!

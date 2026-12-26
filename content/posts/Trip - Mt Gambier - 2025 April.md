@@ -28,7 +28,7 @@ Dates: 18-04 to 22-04
 Dive - Little Blue, ~~Allendale~~
 ~~Dive/Photogram - Here Be Dragons~~
 Photogram - Fossil West
-Photogram - [Grace Cave]({{< relref "posts/Grace Cave.md" >}}) 
+Photogram - [Grace Cave](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Mount%20Gambier%20-%20Lower%20South%20East/Grace%20Cave.md) 
 Photogram - Graveyard
 Dry - Port Mac to Pics (cave data list)
 ~~Visit - Jan for Catch up~~

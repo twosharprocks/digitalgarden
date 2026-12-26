@@ -8,10 +8,10 @@ tags:
   - script
 related:
   - "[[Scripts]]"
-  - "[[Vanuatu]]"
+  - "[Vanuatu](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Vanuatu.md)"
   - "[[Trips - Ideas]]"
   - "[[Exploration]]"
-  - "[[Cave Data Ideas]]"
+  - "Cave Data Ideas"
   - "[[Diving]]"
 language: Python
 ---

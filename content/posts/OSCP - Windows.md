@@ -13,7 +13,6 @@ Tags: [OSCP]({{< relref "posts/oscp.md" >}})
 
 Easy - 1/4
 - [x] Algernon - Easy
-- [x] Squid - Easy
 - [x] Internal - Easy
 - [ ] ~~Kevin - Easy~~ (Aborted)
 

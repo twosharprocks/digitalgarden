@@ -7,11 +7,10 @@ tags:
   - trips
   - caving
 template: "[[Template - Trip]]"
-destination: "[[Murra-El-Elevyn - 6N47]]"
-region: "[[Nullarbor High Plains]]"
+destination: "[Murra-El-Elevyn - 6N47](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Nullarbor%20High%20Plains/Murra-El-Elevyn%20-%206N47.md)"
+region: "[Nullarbor High Plains](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Nullarbor%20High%20Plains.md)"
 dates:
 weather: https://www.bom.gov.au/wa/forecasts/cocklebiddy.shtml
-cavedb: https://app.cavedb.net/share/41c22713-fcc8-479f-b4f8-fe9a9d9d1234.html
 other info: https://www.facebook.com/events/971113211634910/
 related:
   - "[[Trips]]"
@@ -32,7 +31,7 @@ trip photos: https://photos.app.goo.gl/n9dyvhS3y9WGnorx6
 		- 1640: On-air interview
 		- 1850: Arrive at hotel
 		- Reheat leftover breakfast burrito
-		- Research [Murra-El-Elevyn - 6N47]({{< relref "posts/Murra-El-Elevyn - 6N47.md" >}}) & [Tommy Graham's Cave - 6N56]({{< relref "posts/Tommy Graham's Cave - 6N56.md" >}})
+		- Research [Murra-El-Elevyn - 6N47](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Nullarbor%20High%20Plains/Murra-El-Elevyn%20-%206N47.md) & [Tommy Graham's Cave - 6N56](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Nullarbor%20High%20Plains/Tommy%20Graham%27s%20Cave%20-%206N56.md)
 		- *Stay: East West Motel Ceduna (Overnight)*
 
 - 2025-10-10 Fri: *Drive Ceduna-Nurina (7hrs)*
@@ -43,9 +42,9 @@ trip photos: https://photos.app.goo.gl/n9dyvhS3y9WGnorx6
 		- 1230 Leave
 	- *Drive to Nullarbor Roadhouse-Eucla (2hrs)*
 		- 1420 Fuel and loo
-	- *Drive Eucla-[Madura Cave]({{< relref "posts/Madura Cave.md" >}})*
+	- *Drive Eucla-[Madura Cave](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Nullarbor%20High%20Plains/Madura%20Cave.md)*
 		- 360 camera inside and out of cave
-	- *Drive [Madura Cave]({{< relref "posts/Madura Cave.md" >}})-Nurina Camp Site*
+	- *Drive [Madura Cave](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Nullarbor%20High%20Plains/Madura%20Cave.md)-Nurina Camp Site*
 		- 360 camera inside cave
 		- Setup camp, dinner, tea, journal
 		- *Stay: Nurina Camp Site (Overnight)*
@@ -93,11 +92,11 @@ trip photos: https://photos.app.goo.gl/n9dyvhS3y9WGnorx6
 	- Susan & Liz visit campsite (staying at Cocklebiddy Roadhouse)
 
 - 2025-10-17 Fri: *Pack & Drive Murra-Ceduna (8hrs)*
-	- Mitch has sinus squeeze, cancel day trip to [Tommy Graham's Cave - 6N56]({{< relref "posts/Tommy Graham's Cave - 6N56.md" >}})
+	- Mitch has sinus squeeze, cancel day trip to [Tommy Graham's Cave - 6N56](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Nullarbor%20High%20Plains/Tommy%20Graham%27s%20Cave%20-%206N56.md)
 	- Pack up camp
 		- Share remaining water
 		- Contact East-West Motel: Change booking from 10-18 to 10-17
-		- Others move to [Cocklebiddy Cave - 6N48]({{< relref "posts/Cocklebiddy Cave - 6N48.md" >}})
+		- Others move to [Cocklebiddy Cave - 6N48](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Nullarbor%20High%20Plains/Cocklebiddy%20Cave%20-%206N48.md)
 	- *0930 Drive Murra-Eucla (2.8hrs)*
 		- Drop rubbish at Cocklebiddy Roadhouse
 		- 1400 Eucla fuel 

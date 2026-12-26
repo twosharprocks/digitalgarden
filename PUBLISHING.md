@@ -13,10 +13,8 @@ Install `requirements.txt` into the publishing Python environment if needed. On 
 Website images are reading previews; use the original vault attachment for full-resolution survey details.
 
 
-# Karst public-copy rules
+# Separate vaults
 
-The website now prepares effective public sources outside the vault before copying posts. Eight reduced cave summaries use the same verified public text as Karst-Database. Other previously reviewed omissions are retained; changed full originals are flagged while their approved copies remain fixed.
+Run the existing sync.ps1 publisher for Digital-Garden. Only its 1 - Published folder supplies site notes. Catalog records belong in Karst-Database. The garden rejects catalog records and converts Obsidian links to verified public Karst records. Unpublished destinations remain plain text. Shared embeds need a local attachment in each vault.
 
-The private policy and summary registry are required. Missing or conflicting identities, changed approved summaries, protected file matches and unapproved attachments stop publication. Approved cave document references use their published Karst copies. General manuals and publications use publisher links where a hosted copy is inappropriate.
-
-A local `-SkipPush` run performs the full privacy checks and build without committing or publishing. It can run during a maintenance pause. Scheduled publication respects the maintenance gate, and full generated-output and outgoing-history checks remain mandatory before uploading.
+The separate Karst publisher maintains the protected summaries and attachment manifest. The website still checks protected identities, attachment decisions, generated output and outgoing history. Use -SkipPush for a local website build.

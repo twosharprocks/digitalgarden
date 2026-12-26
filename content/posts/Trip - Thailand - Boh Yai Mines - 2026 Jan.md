@@ -6,8 +6,8 @@ status: complete
 tags:
   - trips
 template: "[[Template - Trip]]"
-destination: "[[Boh Yah Mines]]"
-region: "[[Thailand]]"
+destination: "[Boh Yah Mines](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Thailand/Boh%20Yah%20Mines.md)"
+region: "[Thailand](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Thailand.md)"
 dates:
   - "[[2026-01-06]]"
   - "[[2026-01-14]]"

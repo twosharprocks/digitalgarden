@@ -108,14 +108,14 @@ related:
 	4. US - Cosmic Nomad: Johnson Space Centre, VLA, & Roswell
 - Dive
 	- Trip - Bikini Atoll - 2029 June
-	- [Christmas Island]({{< relref "posts/Christmas Island.md" >}}) - Christmas Island Karst Exploration Project
-	- [Muna Island]({{< relref "posts/Muna Island.md" >}})
+	- [Christmas Island](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Christmas%20Island.md) - Christmas Island Karst Exploration Project
+	- [Muna Island](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Muna%20Island.md)
 	- Plura Cave (& WW2 wrecks in Norway?
 	- Other
-		- [Madagascar]({{< relref "posts/madagascar.md" >}})
-		- [Croatia]({{< relref "posts/croatia.md" >}})
-		- [Vietnam]({{< relref "posts/vietnam.md" >}})
-		- [Belize]({{< relref "posts/belize.md" >}})
+		- [Madagascar](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Madagascar.md)
+		- [Croatia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Croatia.md)
+		- [Vietnam](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Vietnam.md)
+		- [Belize](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Belize.md)
 		- US Caves: Florida? Tennessee? Arkansas?
 - Fly
 	- Jump where the sky above is black - *25km/82,000ft or higher*

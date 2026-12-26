@@ -8,10 +8,10 @@ tags:
   - script
 related:
   - "[[Scripts]]"
-  - "[[Sulawesi]]"
+  - "[Sulawesi](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Sulawesi.md)"
   - "[[Trips - Ideas]]"
   - "[[Exploration]]"
-  - "[[Cave Data Ideas]]"
+  - "Cave Data Ideas"
   - "[[Diving]]"
 language: Python
 ---

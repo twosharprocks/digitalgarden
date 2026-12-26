@@ -11,7 +11,7 @@ related:
   - "[[Diving]]"
 ---
 # Processing
-- [ ] [Grace Cave]({{< relref "posts/Grace Cave.md" >}})
+- [ ] [Grace Cave](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Mount%20Gambier%20-%20Lower%20South%20East/Grace%20Cave.md)
 - [ ] LiDAR of Reynella Cave
 # Ideas
 - Photogrammetry - Rig Setup 

@@ -5,7 +5,7 @@ updated: 2026-06-27
 status: complete
 tags:
   - caving
-region: "[[Mount Gambier - Lower South East]]"
+region: "[Mount Gambier - Lower South East](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Mount%20Gambier/README.md)"
 related:
   - "[[Writing]]"
   - "[[Diving]]"

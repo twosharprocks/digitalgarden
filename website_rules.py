@@ -24,22 +24,31 @@ class WebsiteRules:
    self.sources[str(p)]=sha(p.read_bytes())
    if p.suffix.lower()!='.md':raise ValueError('Non-note in Published needs review: '+p.name)
    text=p.read_text(encoding='utf-8-sig');self.texts[str(p)]=text;index.setdefault(identity(p.stem,text),[]).append(p)
-  for rule in rules:
-   paths=index.get(rule['identity'],[])
-   if len(paths)>1 and rule['mode']!='reduced':paths=[p for p in paths if p.stem==rule['name']]
-   if len(paths)!=1:raise ValueError('Missing or ambiguous Karst publishing identity: '+rule['name'])
-   p=paths[0];key=str(p);current=self.texts[key]
-   if rule['mode']=='reviewed' and self.sources[key]!=rule['source_sha256']:self.events.append({'record':p.stem,'source_changed':True,'approved_copy_held_fixed':True,'review_required':True})
-   if rule['mode']=='reduced':
-    summaries=read(PRIVATE/'approved-summaries.json');summary=summaries[rule['identity']]
-    if sha(rule['text'].encode('utf-8'))!=summary['rule_text_sha256']:raise ValueError('Karst public summary rule changed; reconcile approved website copy')
-    public=(PRIVATE/'approved-summaries'/summary['file']).read_bytes()
-    if sha(public)!=summary['sha256']:raise ValueError('Approved website summary changed unexpectedly')
-    self.texts[key]=public.decode('utf-8')
-   elif rule['mode']=='reviewed':self.texts[key]=rule['text']
-   else:
-    front,body=current.split('---',2)[1:];front=re.sub(r'(?m)^related:[^\n]*\n(?:[ \t]+[^\n]*\n|\n)*','',front);self.texts[key]='---'+front+'---'+body
-   if rule['mode']=='reduced' and self.sources[key]!=rule['source_sha256']:self.events.append({'record':p.stem,'public_summary_held_fixed':True})
+  # Only verified Karst routes may become public URLs. Never expose local vault paths.
+  from urllib.parse import parse_qs,urlsplit,quote
+  routes=read(KARST/'policy/published-routes.json')
+  managed=read(KARST/'policy/published-manifest.json')
+  forbidden={r['identity'] for r in rules}
+  def public_link(m):
+   query=parse_qs(urlsplit(m[2]).query)
+   target,_,fragment=query.get('file',[''])[0].partition('#')
+   if query.get('vault')!=['Karst-Database'] or not target.startswith('1 - Published/'):
+    return m[1]
+   path=routes.get(Path(target).stem)
+   if not path or path not in managed or not path.startswith('Records/'):
+    raise ValueError('Karst link awaiting verified publication: '+target)
+   url='https://github.com/twosharprocks/Karst-Database/blob/main/'+quote(path,safe='/')
+   if fragment:url+='#'+quote(fragment.lower().replace(' ','-'),safe='-')
+   return '['+m[1]+']('+url+')'
+  for key,text in self.texts.items():
+   name=Path(key).stem
+   if name=='Trip - Murra El Elevyn - 2025 Oct' and 'template: "[[Template - Trip]]"' in text:
+    text=re.sub(r'(?m)^cavedb:[^\n]*\n','',text)
+   if name in routes or identity(name,text) in forbidden or re.search(r'(?m)^catalog-type:\s*\S',text):
+    raise ValueError('Catalog record belongs only in Karst: '+name)
+   text=re.sub(r'\[([^\]\n]*)\]\((obsidian://open\?[^)\n]+)\)',public_link,text)
+   if 'obsidian://' in text:raise ValueError('Unresolved local link: '+name)
+   self.texts[key]=text
   published=read(PRIVATE/'karst-publication.json') if (PRIVATE/'karst-publication.json').exists() else {'revision':'a91711b0be35b53a5de563e070ff13f8b90c3afa','attachments':read(PRIVATE/'karst-attachment-manifest.json')}
   self.karst_revision=published['revision']
   if not re.fullmatch(r'[0-9a-f]{40}',self.karst_revision):raise ValueError('Invalid published Karst revision')
@@ -112,8 +121,8 @@ class WebsiteRules:
   for rel,raw in expected.items():
    p=self.root/rel;p.parent.mkdir(parents=True,exist_ok=True)
    if not p.exists() or p.read_bytes()!=raw:p.write_bytes(raw)
-  self.verify_sources();save(PRIVATE/'source-manifest.json',{n:sha(b) for n,b in expected.items()});save(PRIVATE/'source-review.json',{'notes':len(expected),'reduced_summaries':8,'events':self.events,'source_hashes':self.sources,'withheld':[Path(p).name for p in self.excluded]})
-  print(f'Website sources prepared: {len(expected)} notes; eight reduced public versions retained.')
+  self.verify_sources();save(PRIVATE/'source-manifest.json',{n:sha(b) for n,b in expected.items()});save(PRIVATE/'source-review.json',{'notes':len(expected),'reduced_summaries':0,'events':self.events,'source_hashes':self.sources,'withheld':[Path(p).name for p in self.excluded]})
+  print(f'Website sources prepared: {len(expected)} notes; Karst records excluded.')
 if __name__=='__main__':
  p=argparse.ArgumentParser();p.add_argument('--vault',type=Path,required=True);p.add_argument('--site',type=Path,default=Path(__file__).resolve().parent);p.add_argument('--prepare',action='store_true');a=p.parse_args();plan=WebsiteRules(a.vault,a.site)
  if a.prepare:plan.prepare()

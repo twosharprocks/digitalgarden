@@ -10,7 +10,7 @@ related:
   - "[[Scripts]]"
   - "[[Trips - Ideas]]"
   - "[[Exploration]]"
-  - "[[Cave Data Ideas]]"
+  - "Cave Data Ideas"
   - "[[Caving - Ideas]]"
   - "[[Diving]]"
 language: Python

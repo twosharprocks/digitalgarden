@@ -33,26 +33,26 @@ related:
 
 - 2025-08-03 Sun: Diving Day 1
 	- Check-out of Zenith Hotel
-	- See Robin: Setup gear, Brief [Gua Lanto]({{< relref "posts/Gua Lanto.md" >}})
-	- Drive to [Gua Lanto]({{< relref "posts/Gua Lanto.md" >}}) & Dive
+	- See Robin: Setup gear, Brief [Gua Lanto](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Baubau%20Island/Gua%20Lanto.md)
+	- Drive to [Gua Lanto](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Baubau%20Island/Gua%20Lanto.md) & Dive
 	- Drive to Baubau ferry: Get lunch, get sandles, wait until 2pm
 	- Ferry to Wanmengkoli (Muna Island)
 	- Truck to Kadena Glamping Dive Resort -> Check-In
-	- Dive Brief & Dive [La Hambe]({{< relref "posts/La Hambe.md" >}})
+	- Dive Brief & Dive [La Hambe](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/La%20Hambe.md)
 
 - 2025-08-04 Mon: Diving Day 2
-	- Dive Brief: [Kaidaiula]({{< relref "posts/kaidaiula.md" >}})
-		- Drive to [Kaidaiula]({{< relref "posts/kaidaiula.md" >}}): *Rock N Roll Divers already on-site*
+	- Dive Brief: [Kaidaiula](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Sulawesi/Kaidaiula.md)
+		- Drive to [Kaidaiula](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Sulawesi/Kaidaiula.md): *Rock N Roll Divers already on-site*
 		- Drive back to Kadena Glamping
-	- Dive Brief: [Gua La Pahia]({{< relref "posts/Gua La Pahia.md" >}}) & Dive
-	- Drive to [Kaidaiula]({{< relref "posts/kaidaiula.md" >}}) & Dive
+	- Dive Brief: [Gua La Pahia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Gua%20La%20Pahia.md) & Dive
+	- Drive to [Kaidaiula](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Sulawesi/Kaidaiula.md) & Dive
 	- Return to Kadena
 
 - 2025-08-05 Tue: Diving Day 3
 	- Breakfast 
-	- Dive Brief: [Moko Morete]({{< relref "posts/Moko Morete.md" >}})
-	- Drive to [Moko Morete]({{< relref "posts/Moko Morete.md" >}}) & Dive
-	- Lunch at [Permandian Moko]({{< relref "posts/Permandian Moko.md" >}}) 
+	- Dive Brief: [Moko Morete](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Moko%20Morete.md)
+	- Drive to [Moko Morete](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Moko%20Morete.md) & Dive
+	- Lunch at [Permandian Moko](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Permandian%20Moko.md) 
 		- Saw a sea turtle!?
 	- Drive to Kadena: Kid crashed moped in road
 	- Room v hot - sorted Obsidian in dining area, then hung out in pool
@@ -62,42 +62,42 @@ related:
 	- 0420-0455 Call to Prayer
 	- 0730 Breakfast (American)
 		- Google Translate to explain AC issue to hotel staff
-	- 0830 Dive Brief: [La Ode Panu]({{< relref "posts/La Ode Panu.md" >}})
-	- Drive to [La Ode Panu]({{< relref "posts/La Ode Panu.md" >}}), photogram cave entrance, & Dive then lunch at site
+	- 0830 Dive Brief: [La Ode Panu](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/La%20Ode%20Panu.md)
+	- Drive to [La Ode Panu](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/La%20Ode%20Panu.md), photogram cave entrance, & Dive then lunch at site
 	- Drive Kadena - AC fixed and room cleaned! 
 
 - 2025-08-07 Thu: Diving Day 5
 	- 0430-0455 Call to Prayer
 	- 0830 Breakfast: Buffet
-	- 0900 Dive Brief: [Labungkari]({{< relref "posts/labungkari.md" >}})
-	- Drive to [Labungkari]({{< relref "posts/labungkari.md" >}}) & Dive
+	- 0900 Dive Brief: [Labungkari](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Labungkari.md)
+	- Drive to [Labungkari](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Labungkari.md) & Dive
 	- Drive Kadena (via icecream)
 	- 360 video backups and transfer to phone for posts (1st post)
 
 - 2025-08-08 Fri: Diving Day 6 
 	- Last day diving with Kez
 	- Breakfast: Nasi Goreng
-	- 0900 Dive Brief: [Laulawi]({{< relref "posts/Gua Laulawi.md" >}}) 
-	- Drive to [Laulawi]({{< relref "posts/Gua Laulawi.md" >}}) & Dive
+	- 0900 Dive Brief: [Laulawi](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Laulawi.md) 
+	- Drive to [Laulawi](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Laulawi.md) & Dive
 	- Drive Kadena (via icecream)
 	- 360 video trimming for social media posts
 
 - 2025-08-09 Sat: Diving Day 7
 	- Just me & Faz - No Kez or Chaca
 	- 0800 Analyse gas & breakfast (Nasi Goreng)
-	- 0900 Dive brief: [Oe Mamba Kecil]({{< relref "posts/Oe Mamba Kecil.md" >}}) & [Gua Wandoke]({{< relref "posts/Gua Wandoke.md" >}})
-	- Drive to [Oe Mamba Kecil]({{< relref "posts/Oe Mamba Kecil.md" >}}) & Dive
-	- Lunch, then dive [Gua Wandoke]({{< relref "posts/Gua Wandoke.md" >}})
+	- 0900 Dive brief: [Oe Mamba Kecil](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Oe%20Mamba%20Kecil.md) & [Gua Wandoke](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Gua%20Wandoke.md)
+	- Drive to [Oe Mamba Kecil](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Oe%20Mamba%20Kecil.md) & Dive
+	- Lunch, then dive [Gua Wandoke](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Gua%20Wandoke.md)
 	- Drive Kadena (via icecream)
 	- 360 video backups and trimming for social media
 - 2025-08-10 Sun: Diving Day 8
-	- Dive Brief [Moko Panjang]({{< relref "posts/Moko Panjang.md" >}}) & [La Ode Palsu]({{< relref "posts/La Ode Palsu.md" >}}) 
-	- Drive [Moko Panjang]({{< relref "posts/Moko Panjang.md" >}})
+	- Dive Brief [Moko Panjang](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Moko%20Panjang.md) & [La Ode Palsu](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/La%20Ode%20Palsu.md) 
+	- Drive [Moko Panjang](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Moko%20Panjang.md)
 - 2025-08-11 Mon: Diving Day 9
 	- Leon/Chris arrive
 - 2025-08-12 Tue: Diving Day 10 (Last diving day)
 	- Kez/Susan/Liz fly out 
-	- Dive Brief & Dive [Laulawi]({{< relref "posts/Gua Laulawi.md" >}})
+	- Dive Brief & Dive [Laulawi](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Muna%20Island/Laulawi.md)
 	- Clean, dry, and pack gear
 - 2025-08-13 Wed: Leave Muna Island
 	- Breakfast, Pack Gear & Admin, 
@@ -239,7 +239,7 @@ Logistics
 	- "Fast boats": Wooden/fibreglass transport boats with no schedule which leave once they have a full passenger load.
 - Hotels
 	- Baubau: Zenith Hotel 
-		- Excellent rooms and great buffet breakfast. You'll only stay at Zenith the night you land in Baubau (likely diving [Gua Lanto]({{< relref "posts/Gua Lanto.md" >}}) the next morning) or the night before you fly out of Baubau (getting a taxi to the airport at 0500)
+		- Excellent rooms and great buffet breakfast. You'll only stay at Zenith the night you land in Baubau (likely diving [Gua Lanto](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Baubau%20Island/Gua%20Lanto.md) the next morning) or the night before you fly out of Baubau (getting a taxi to the airport at 0500)
 	- Muna Island: Kadena Glamping Dive Resort
 		- Excellent accommodation all around. They will handle your airport transfer from/to Baubau on request, or it will be organised by your dive operator
 # References

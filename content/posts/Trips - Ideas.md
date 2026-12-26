@@ -30,57 +30,57 @@ aliases:
 - Pacific Islands - Niue and the Loyalty Islands (esp. Lifou) (See ChatGPT discussion)
 
 ## Interest - Highest
-- [Oceania]({{< relref "posts/oceania.md" >}})
-	- [Christmas Island]({{< relref "posts/Christmas Island.md" >}}) - August
+- [Oceania](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Oceania.md)
+	- [Christmas Island](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Christmas%20Island.md) - August
 		- Christmas Island Karst Exploration Project 
-	- [Sulawesi]({{< relref "posts/Sulawesi.md" >}}) - Return with survey plan?
-	- [Kalimantan]({{< relref "posts/Kalimantan.md" >}}) (Q1)
-	- [Philippines]({{< relref "posts/philippines.md" >}}) (Q1)
-	- [Timor-Leste]({{< relref "posts/timor-leste.md" >}}) - September
-	- [Nullarbor High Plains]({{< relref "posts/Nullarbor High Plains.md" >}}) - Tommy Grahams, Pannikin Plains, & surrounding area
-- [Asia]({{< relref "posts/Asia.md" >}}) 
-	- [Laos]({{< relref "posts/laos.md" >}}), [Vietnam]({{< relref "posts/vietnam.md" >}}), [Thailand]({{< relref "posts/thailand.md" >}}), [Malaysia]({{< relref "posts/malaysia.md" >}})
-- [Europe]({{< relref "posts/europe.md" >}})
-	- [Malta - Gozo]({{< relref "posts/Malta - Gozo.md" >}}) (Q3)
-	- [France]({{< relref "posts/france.md" >}}), [Spain]({{< relref "posts/spain.md" >}}), [Portugal]({{< relref "posts/portugal.md" >}}) (Q3)
-	- [Balkans]({{< relref "posts/balkans.md" >}}): [Hungary]({{< relref "posts/hungary.md" >}}) (Molnar Janos - when?) [Croatia]({{< relref "posts/croatia.md" >}}), [Bosnia & Herzegovina]({{< relref "posts/Bosnia & Herzegovina.md" >}}), [Montenegro]({{< relref "posts/montenegro.md" >}})
-- [Africa]({{< relref "posts/africa.md" >}})
-	- [Madagascar]({{< relref "posts/madagascar.md" >}}) (Q3) - Contact Ryan Dart
+	- [Sulawesi](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Sulawesi.md) - Return with survey plan?
+	- [Kalimantan](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Kalimantan.md) (Q1)
+	- [Philippines](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Philippines.md) (Q1)
+	- [Timor-Leste](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Timor-Leste.md) - September
+	- [Nullarbor High Plains](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Nullarbor%20High%20Plains.md) - Tommy Grahams, Pannikin Plains, & surrounding area
+- [Asia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Asia.md) 
+	- [Laos](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Laos.md), [Vietnam](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Vietnam.md), [Thailand](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Thailand.md), [Malaysia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Malaysia.md)
+- [Europe](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Europe.md)
+	- [Malta - Gozo](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Malta%20-%20Gozo.md) (Q3)
+	- [France](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/France.md), [Spain](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Spain.md), [Portugal](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Portugal.md) (Q3)
+	- [Balkans](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Balkans.md): [Hungary](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Hungary.md) (Molnar Janos - when?) [Croatia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Croatia.md), [Bosnia & Herzegovina](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Bosnia%20%26%20Herzegovina.md), [Montenegro](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Montenegro.md)
+- [Africa](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Africa.md)
+	- [Madagascar](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Madagascar.md) (Q3) - Contact Ryan Dart
 ## Interest - Strong
-- [Europe]({{< relref "posts/europe.md" >}})
-	- [Balkans]({{< relref "posts/balkans.md" >}}) & Eastern Med: Ideal May/Jun & Sep/Oct
-		- [Greece]({{< relref "posts/greece.md" >}}), [Albania]({{< relref "posts/albania.md" >}}), [Crete]({{< relref "posts/crete.md" >}}), [Cyprus]({{< relref "posts/cyprus.md" >}}), [Czechia]({{< relref "posts/czechia.md" >}}), [Bulgaria]({{< relref "posts/bulgaria.md" >}}), [Serbia]({{< relref "posts/serbia.md" >}}), [Kosovo]({{< relref "posts/kosovo.md" >}}),  [Italy]({{< relref "posts/italy.md" >}}), [Slovakia]({{< relref "posts/slovakia.md" >}}), [Slovenia]({{< relref "posts/slovenia.md" >}}), [Romania]({{< relref "posts/romania.md" >}}), [Croatia]({{< relref "posts/croatia.md" >}}), [Bosnia & Herzegovina]({{< relref "posts/Bosnia & Herzegovina.md" >}}), [Montenegro]({{< relref "posts/montenegro.md" >}})
+- [Europe](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Europe.md)
+	- [Balkans](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Balkans.md) & Eastern Med: Ideal May/Jun & Sep/Oct
+		- [Greece](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Greece.md), [Albania](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Albania.md), [Crete](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Crete.md), [Cyprus](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Cyprus.md), [Czechia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Czechia.md), [Bulgaria](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Bulgaria.md), [Serbia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Serbia.md), [Kosovo](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Kosovo.md),  [Italy](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Italy.md), [Slovakia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Slovakia.md), [Slovenia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Slovenia.md), [Romania](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Romania.md), [Croatia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Croatia.md), [Bosnia & Herzegovina](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Bosnia%20%26%20Herzegovina.md), [Montenegro](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Montenegro.md)
 	- Western Europe: Aug/Sept
-		- [Portugal]({{< relref "posts/portugal.md" >}}), [Spain]({{< relref "posts/spain.md" >}}), [France]({{< relref "posts/france.md" >}}), [Mallorca - Spain]({{< relref "posts/Mallorca - Spain.md" >}}), [Morocco]({{< relref "posts/morocco.md" >}}), [Sardinia - Italy]({{< relref "posts/Sardinia - Italy.md" >}}), [Sicily - Italy]({{< relref "posts/Sicily - Italy.md" >}})
-- Asia: [Malaysia]({{< relref "posts/malaysia.md" >}})
+		- [Portugal](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Portugal.md), [Spain](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Spain.md), [France](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/France.md), [Mallorca - Spain](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Mallorca%20-%20Spain.md), [Morocco](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Morocco.md), [Sardinia - Italy](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Sardinia%20-%20Italy.md), [Sicily - Italy](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Sicily%20-%20Italy.md)
+- Asia: [Malaysia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Malaysia.md)
 - Central Asia: 
-	- [Georgia]({{< relref "posts/georgia.md" >}}), [Kazakhstan]({{< relref "posts/kazakhstan.md" >}}), [Kyrgyzstan]({{< relref "posts/kyrgyzstan.md" >}}), [Armenia]({{< relref "posts/armenia.md" >}}) 
+	- [Georgia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Georgia.md), [Kazakhstan](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Kazakhstan.md), [Kyrgyzstan](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Kyrgyzstan.md), [Armenia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Armenia.md) 
 
-- [Oceania]({{< relref "posts/oceania.md" >}})
-	- [Cook Islands]({{< relref "posts/Cook Islands.md" >}})
-	- [West Timor]({{< relref "posts/West Timor.md" >}})
-	- [Papua New Guinea]({{< relref "posts/Papua New Guinea.md" >}})
-	- [West Papua]({{< relref "posts/West Papua.md" >}})
-	- [New Caledonia]({{< relref "posts/New Caledonia.md" >}})
-	- [Solomon Islands]({{< relref "posts/Solomon Islands.md" >}}) 
-	- [Samoa]({{< relref "posts/samoa.md" >}}) & [Tonga]({{< relref "posts/tonga.md" >}})
-	- [Vietnam]({{< relref "posts/vietnam.md" >}})
+- [Oceania](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Oceania.md)
+	- [Cook Islands](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Cook%20Islands.md)
+	- [West Timor](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/West%20Timor.md)
+	- [Papua New Guinea](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Papua%20New%20Guinea.md)
+	- [West Papua](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/West%20Papua.md)
+	- [New Caledonia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/New%20Caledonia.md)
+	- [Solomon Islands](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Solomon%20Islands.md) 
+	- [Samoa](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Samoa.md) & [Tonga](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Tonga.md)
+	- [Vietnam](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Vietnam.md)
 - Other
 	- Antarctica (Non-diving)
-	- [Dominican Republic]({{< relref "posts/Dominican Republic.md" >}})
-	- [South Africa]({{< relref "posts/South Africa.md" >}})
-	- [Tanzania]({{< relref "posts/tanzania.md" >}})
+	- [Dominican Republic](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Dominican%20Republic.md)
+	- [South Africa](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/South%20Africa.md)
+	- [Tanzania](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Tanzania.md)
 
 ## Interest - Good
-- Americas: [Bahamas]({{< relref "posts/bahamas.md" >}}), [Belize]({{< relref "posts/belize.md" >}}), [Brazil]({{< relref "posts/brazil.md" >}}), [Cayman Islands]({{< relref "posts/Cayman Islands.md" >}}), [Jamaica]({{< relref "posts/jamaica.md" >}}), [Florida]({{< relref "posts/florida.md" >}}), [Yucatan]({{< relref "posts/Yucatan.md" >}})
-- Europe: [Mallorca - Spain]({{< relref "posts/Mallorca - Spain.md" >}}) [Iceland]({{< relref "posts/iceland.md" >}})
-- Africa: [Nigeria]({{< relref "posts/nigeria.md" >}}), [Zimbabwe]({{< relref "posts/zimbabwe.md" >}})
-- Asia: [Mongolia]({{< relref "posts/mongolia.md" >}}), [Bhutan]({{< relref "posts/bhutan.md" >}}), [China]({{< relref "posts/china.md" >}}), [Moluccas]({{< relref "posts/Moluccas.md" >}}), [Sri Lanka]({{< relref "posts/Sri Lanka.md" >}}), [Minamidaito (South Daito)]({{< relref "posts/Minamidaito (South Daito).md" >}}) - CCR only fun trip?
-- Other: [Oman]({{< relref "posts/oman.md" >}}), [Türkiye-Turkey]({{< relref "posts/Türkiye-Turkey.md" >}}), [Seychelles]({{< relref "posts/seychelles.md" >}}), [Tajikistan]({{< relref "posts/tajikistan.md" >}}), [Azerbaijan]({{< relref "posts/azerbaijan.md" >}})
+- Americas: [Bahamas](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Bahamas.md), [Belize](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Belize.md), [Brazil](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Brazil.md), [Cayman Islands](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Cayman%20Islands.md), [Jamaica](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Jamaica.md), [Florida](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Florida.md), [Yucatan](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Yucatan.md)
+- Europe: [Mallorca - Spain](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Mallorca%20-%20Spain.md) [Iceland](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Iceland.md)
+- Africa: [Nigeria](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Nigeria.md), [Zimbabwe](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Zimbabwe.md)
+- Asia: [Mongolia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Mongolia.md), [Bhutan](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Bhutan.md), [China](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/China.md), [Moluccas](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Moluccas.md), [Sri Lanka](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Sri%20Lanka.md), [Minamidaito (South Daito)](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Minamidaito%20%28South%20Daito%29.md) - CCR only fun trip?
+- Other: [Oman](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Oman.md), [Türkiye-Turkey](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/T%C3%BCrkiye-Turkey.md), [Seychelles](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Seychelles.md), [Tajikistan](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Tajikistan.md), [Azerbaijan](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Azerbaijan.md)
 
 ## Interest - Low & Not Viable
-- Low Interest: [Algeria]({{< relref "posts/Algeria.md" >}}), [Ethiopia]({{< relref "posts/ethiopia.md" >}}), [Roe Plains]({{< relref "posts/Roe Plains.md" >}}), [Mauritius]({{< relref "posts/mauritius.md" >}}), [Vanuatu]({{< relref "posts/vanuatu.md" >}}), [Réunion Island]({{< relref "posts/Réunion Island.md" >}}), [Tunisia]({{< relref "posts/tunisia.md" >}})
-- Not Currently Viable: [Cameroon]({{< relref "posts/cameroon.md" >}}), [Democratic Republic of Congo]({{< relref "posts/Democratic Republic of Congo.md" >}}), [Rwanda]({{< relref "posts/rwanda.md" >}}), [Iran]({{< relref "posts/iran.md" >}}), [Lebanon]({{< relref "posts/lebanon.md" >}}), [China]({{< relref "posts/china.md" >}}) (High Security Impact) [Cuba]({{< relref "posts/cuba.md" >}}) (High Visa Impact), [Venezuela]({{< relref "posts/venezuela.md" >}})
+- Low Interest: [Algeria](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Algeria.md), [Ethiopia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Ethiopia.md), [Roe Plains](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Roe%20Plains.md), [Mauritius](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Mauritius.md), [Vanuatu](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Vanuatu.md), [Réunion Island](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/R%C3%A9union%20Island.md), [Tunisia](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Tunisia.md)
+- Not Currently Viable: [Cameroon](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Cameroon.md), [Democratic Republic of Congo](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Democratic%20Republic%20of%20Congo.md), [Rwanda](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Rwanda.md), [Iran](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Iran.md), [Lebanon](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Lebanon.md), [China](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/China.md) (High Security Impact) [Cuba](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Cuba.md) (High Visa Impact), [Venezuela](https://github.com/twosharprocks/Karst-Database/blob/main/Records/Regions/Venezuela.md)
 
 ---
 # Soggy Wombat Safaris - Solo
