@@ -91,7 +91,10 @@
                     {{- $match = . -}}
                   {{- end -}}
                 {{- end -}}
-                {{- if $match -}}
+                {{- $catalog := findRESubmatch `^\[([^\]]+)\]\((https://github\.com/twosharprocks/Karst-Database/blob/main/Records/[^)\s]+)\)$` $raw 1 -}}
+                {{- if $catalog -}}
+                  <a href="{{ index $catalog 0 2 }}">{{ index $catalog 0 1 }}</a>{{ " " }}
+                {{- else if $match -}}
                   <a href="{{ $match.RelPermalink }}">{{ $label }}</a>{{ " " }}
                 {{- else -}}
                   <span>{{ $label }}</span>{{ " " }}
